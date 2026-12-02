@@ -22,6 +22,10 @@ Leia antes de planejar. Não repita tema, produto principal ou formato de capa d
 | 29/11 | Reel Foto real | Feijão carioca 1 kg: 3 marcas, 3 preços | Tia Dora R$ 7,89 (Mix, 03/11), Tio Beto R$ 8,99 e Joãozinho Premium R$ 9,99 (Nossa Horta, 21/11); R$ 2,10/kg |
 | 01/12 | Print nativo | Pergunta: quanto você pagou no quilo da macaxeira | macaxeira R$ 4,19 (Primavera II, 19/10) x R$ 4,99 (Nossa Horta, 21/11); pepino R$ 4,39 (Mix, 14/10) x R$ 4,99 (Nossa Horta, 21/11) |
 | 03/12 | Encarte (conta) | Ovo: preço por unidade | Iana 20 un R$ 11,99 (Mix, 30/10) = 0,60; Pavão 30 un R$ 19,50 (Campeiro Matriz, 13/11) = 0,65; brancos 30 un R$ 21,99 (Primavera II, 19/10) = 0,73 |
+| 04/12 | Encarte (capa 2 fotos) | Pimentão: o quilo de R$ 11,99 a R$ 19,99; cada mercado ganha num item | pimentão R$ 11,99/kg (Nossa Horta, 26/09) → R$ 12,99 (03/10) x R$ 19,99/kg (Primavera II, 19/10); repolho roxo R$ 8,59 (Primavera II, 19/10) x R$ 11,99 (Nossa Horta, 26/09); abobrinha R$ 4,59 (Primavera II, 29/09) x R$ 6,49 (Nossa Horta, 14/09) |
+| 06/12 | Reel Foto real | Rap10 integral custa mais caro? Mesmo preço nas 3 versões | Rap10 Integral, Original e Muito Fit 297 g R$ 14,85 cada; Bis Branco 100 g R$ 8,50 (Milênio, 30/11) |
+| 08/12 | Print nativo | Pergunta: o que não pode faltar na ceia de Natal | sem preços (lista arroz, farofa, frango, maionese) |
+| 10/12 | Encarte (conta por quilo) | Flocão 400 g x 500 g: olha o peso | Sinhá 400 g R$ 2,19 (Mix, 27/08) = 5,48/kg; Amafil 500 g R$ 4,25 (Campeiro, 11/09) = 8,50/kg; Bonoflokos 400 g R$ 0,99 oferta (Mix, 30/08) = 2,48/kg |
 
 ## Lições
 - Sempre confira a etiqueta na foto: cadastros errados já trocaram marca (feijão Da Casa x Tia Dora, açúcar Cauaxi x Itajá, óleo Concórdia x ABC), tamanho (água sanitária 1 L x 2 L, ovos 20 x 30) e preço de atacado x varejo.
@@ -29,3 +33,5 @@ Leia antes de planejar. Não repita tema, produto principal ou formato de capa d
 - O plano do Metricool é gratuito: sem fluxo de aprovação. Rascunho (draft) não é publicado sozinho.
 - Vídeo de fora do Estúdio (ex.: Gemini, 720x1280) falhou no Threads. Antes de agendar, reencode em 1080x1920, 30 fps, H.264 yuv420p e AAC; assim o Threads aceitou.
 - 25/11: no Nossa Horta (21/11), os dois cadastros "Feijão Carioca Tia Dora 1 kg" eram Joãozinho Premium (R$ 9,99) e Tio Beto (R$ 8,99); o "Tempero Completo Centromix 500 g" tem etiqueta de 500 g sobre pote de 300 g (descartado); ovos "Iana 20x1" do Campeiro eram Pavão cartela de 30.
+- 02/12: cadastros com preço de atacado no lugar do varejo (álcool Start 1 L: 9,85 x 9,99; Tixan 1,6 kg: 19,95 x 20,79; água sanitária Clorito 2 L: 4,89 x 5,15; Toddynho: 2,49 x 2,59; leite cond. Piracanjuba: 6,95 x 7,15; arroz Tia Dora 5 kg 20/09: 19,89 x 19,99; óleo ABC 17/09: 8,99 x 9,09). Outros erros: água sanitária Clorada é 1 L (cadastro 2 L); "Arroz Tia Dora 5 kg" de 09/11 é Bom de Gosto; álcool Sol 70 é R$ 10,79 (cadastro 10,00); pão brioche Pão da Hora 360 g é R$ 13,99 (cadastro 13,00). Pinho Sol é concentrado: não comparar por litro com desinfetante pronto.
+- Banner do Mix Mateus traz rosto de apresentador: enquadre só a etiqueta.
