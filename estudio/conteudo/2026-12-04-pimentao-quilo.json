@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-04-pimentao-quilo",
+  "estilo": "encarte",
+  "aviso": "Preços da comunidade; podem variar",
+  "paginas": [
+    {
+      "tipo": "fotos",
+      "faixa": "Pimentão em Altamira",
+      "titulo": "O quilo de\n**R$ 11,99 a R$ 19,99**",
+      "altura": 400,
+      "fotos": [
+        {"foto": "fotos-app/2026-09-26-12ab5881.jpg", "rotulo": "Nossa Horta|26/09, o quilo", "preco": "11,99", "cor": "barato", "foco": "50% 75%"},
+        {"foto": "fotos-app/2026-10-19-17b8bfb1.jpg", "rotulo": "Primavera II|19/10, o quilo", "preco": "19,99", "cor": "caro", "foco": "50% 50%"}
+      ],
+      "selo": "R$ 8 no mesmo quilo",
+      "aviso": "Mercados e datas diferentes: 26/09 e 19/10/2026"
+    },
+    {
+      "tipo": "conta",
+      "faixa": "Na ponta do lápis",
+      "titulo": "1 kg de pimentão:",
+      "linhas": [
+        "Primavera II (19/10): **R$ 19,99**",
+        "Nossa Horta (26/09): ++R$ 11,99++",
+        "Diferença: **R$ 8,00 no quilo**"
+      ],
+      "aviso": "Preços da comunidade em 26/09 e 19/10/2026"
+    },
+    {
+      "tipo": "fotos",
+      "faixa": "No mesmo mercado",
+      "titulo": "Em uma semana,\nsubiu R$ 1",
+      "titulo_menor": true,
+      "fotos": [
+        {"foto": "fotos-app/2026-09-26-12ab5881.jpg", "rotulo": "Nossa Horta|26/09", "preco": "11,99", "cor": "barato", "foco": "50% 75%"},
+        {"foto": "fotos-app/2026-10-03-1f6718c3.jpg", "rotulo": "Nossa Horta|03/10", "preco": "12,99", "cor": "caro", "foco": "50% 75%"}
+      ],
+      "aviso": "Pimentão, o quilo: 26/09 e 03/10/2026"
+    },
+    {
+      "tipo": "fotos",
+      "faixa": "Repolho roxo",
+      "titulo": "Aqui foi\n**o contrário**",
+      "titulo_menor": true,
+      "fotos": [
+        {"foto": "fotos-app/2026-10-19-404842bc.jpg", "rotulo": "Primavera II|19/10, o quilo", "preco": "8,59", "cor": "barato", "foco": "50% 70%"},
+        {"foto": "fotos-app/2026-09-26-ab75e772.jpg", "rotulo": "Nossa Horta|26/09, o quilo", "preco": "11,99", "cor": "caro", "foco": "50% 75%"}
+      ],
+      "aviso": "Datas diferentes: 26/09 e 19/10/2026"
+    },
+    {
+      "tipo": "fotos",
+      "faixa": "Abobrinha",
+      "titulo": "De novo,\n**o outro ganhou**",
+      "titulo_menor": true,
+      "fotos": [
+        {"foto": "fotos-app/2026-09-29-0fddbf74.jpg", "rotulo": "Primavera II|29/09, o quilo", "preco": "4,59", "cor": "barato", "foco": "50% 70%"},
+        {"foto": "fotos-app/2026-09-14-bf6e9774.jpg", "rotulo": "Nossa Horta|14/09, o quilo", "preco": "6,49", "cor": "caro", "foco": "50% 70%"}
+      ],
+      "aviso": "Datas diferentes: 14/09 e 29/09/2026"
+    },
+    {
+      "tipo": "lista",
+      "faixa": "Dica",
+      "titulo": "Na feira do mercado:",
+      "itens": [
+        "Nenhum mercado ganha em tudo",
+        "Compare item por item, pelo quilo",
+        "Verdura muda toda semana: veja a data no app"
+      ],
+      "selo": "É de graça"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Manda pra\nquem faz\na feira.",
+      "texto": "Preços fotografados por vizinhos. **Viu o pimentão de hoje? Registra no app.**",
+      "selo": "Cadastro grátis: localprice.com.br"
+    }
+  ]
+}

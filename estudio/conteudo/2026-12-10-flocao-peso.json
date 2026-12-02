@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-10-flocao-peso",
+  "estilo": "encarte",
+  "aviso": "Preços da comunidade; podem variar",
+  "paginas": [
+    {
+      "tipo": "fotos",
+      "faixa": "Flocão de milho",
+      "titulo": "400 g ou 500 g?\n**Olha o peso!**",
+      "altura": 400,
+      "fotos": [
+        {"foto": "fotos-app/2026-08-27-652a39c4.jpg", "rotulo": "Sinhá 400 g|Mix Mateus, 27/08", "preco": "2,19", "foco": "50% 25%"},
+        {"foto": "fotos-app/2026-09-11-36f00b0a.jpg", "rotulo": "Amafil 500 g|Campeiro, 11/09", "preco": "4,25", "foco": "50% 75%"}
+      ],
+      "selo": "Compare pelo quilo",
+      "aviso": "Marcas, tamanhos e datas diferentes"
+    },
+    {
+      "tipo": "conta",
+      "faixa": "Pacote de 400 g",
+      "titulo": "Multiplique por 2,5:",
+      "linhas": [
+        "Sinhá 400 g: R$ 2,19 × 2,5",
+        "= **R$ 5,48 o quilo**"
+      ],
+      "aviso": "Mix Mateus, 27/08/2026"
+    },
+    {
+      "tipo": "conta",
+      "faixa": "Pacote de 500 g",
+      "titulo": "Multiplique por 2:",
+      "linhas": [
+        "Amafil 500 g: R$ 4,25 × 2",
+        "= **R$ 8,50 o quilo**"
+      ],
+      "aviso": "Campeiro, 11/09/2026"
+    },
+    {
+      "tipo": "fotos",
+      "faixa": "Na oferta",
+      "titulo": "Teve flocão\na ++R$ 0,99++",
+      "titulo_menor": true,
+      "fotos": [
+        {"foto": "fotos-app/2026-08-30-15dc3ec5.jpg", "rotulo": "Bonoflokos 400 g|Mix Mateus, 30/08", "preco": "0,99", "nota": "R$ 2,48 o quilo", "cor": "barato", "foco": "50% 60%"}
+      ],
+      "aviso": "Oferta de 30/08/2026; pode ter acabado"
+    },
+    {
+      "tipo": "conta",
+      "faixa": "Do menor ao maior",
+      "titulo": "O quilo do flocão:",
+      "linhas": [
+        "Bonoflokos, oferta (30/08): ++R$ 2,48++",
+        "Sinhá (27/08): R$ 5,48",
+        "Amafil (11/09): **R$ 8,50**"
+      ],
+      "aviso": "Marcas diferentes; preços de 27/08 a 11/09/2026"
+    },
+    {
+      "tipo": "lista",
+      "faixa": "Dica",
+      "titulo": "Antes do cuscuz:",
+      "itens": [
+        "Pacote menor parece mais barato: olha o peso",
+        "400 g × 2,5 ou 500 g × 2 dá o preço do quilo",
+        "Oferta acaba: confira a data no app"
+      ],
+      "selo": "É de graça"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Manda pra\nquem faz\no cuscuz.",
+      "texto": "Preços fotografados por vizinhos. **Viu o flocão de hoje? Registra no app.**",
+      "selo": "Cadastro grátis: localprice.com.br"
+    }
+  ]
+}

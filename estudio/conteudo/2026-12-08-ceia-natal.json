@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-08-ceia-natal",
+  "estilo": "print",
+  "paginas": [
+    {
+      "tipo": "post",
+      "texto": "O que ==não pode faltar== na sua ceia de Natal?",
+      "sub": "Comenta aqui. Arrasta pra ver a lista que a gente começou.",
+      "meta": ["Pergunta da semana", "Ceia 2026"]
+    },
+    {
+      "tipo": "lista",
+      "texto": "Na ceia aqui de casa não falta:",
+      "grande": false,
+      "itens": [
+        "Arroz",
+        "Farofa",
+        "Frango assado",
+        "Salada de maionese"
+      ],
+      "falta": "E na sua?"
+    },
+    {
+      "tipo": "campo",
+      "texto": "Qual item da ceia ==mais pesa no bolso?==",
+      "grande": false,
+      "placeholder": "Aqui em casa é o...",
+      "botao": "Publicar"
+    },
+    {
+      "tipo": "post",
+      "texto": "Antes de comprar, ==olha o preço no app==",
+      "grande": false,
+      "sub": "Viu o item na prateleira? Tira foto da etiqueta: o app lê o produto e o preço, e o vizinho fica sabendo onde está mais barato."
+    },
+    {
+      "tipo": "cta",
+      "texto": "Manda pra quem ==vai fazer a ceia.==",
+      "sub": "E comenta o item que não pode faltar.",
+      "meta": ["Cadastro grátis", "localprice.com.br"]
+    }
+  ]
+}

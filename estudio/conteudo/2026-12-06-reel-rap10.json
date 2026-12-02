@@ -1,0 +1,340 @@
+{
+  "id": "2026-12-06-reel-rap10",
+  "foto": "fotos-app/2026-11-30-dad22935.jpg",
+  "cenas": [
+    {
+      "tipo": "fundo",
+      "dur": 2.8,
+      "textos": [
+        {
+          "t": 0.1,
+          "estilo": "grande",
+          "texto": "Rap10 integral",
+          "pos": [
+            540,
+            660
+          ],
+          "tam": 96
+        },
+        {
+          "t": 0.4,
+          "estilo": "grande",
+          "texto": "**custa mais caro?**",
+          "pos": [
+            540,
+            790
+          ],
+          "tam": 96
+        }
+      ],
+      "caixa": {
+        "t": 1.2,
+        "y": 1040,
+        "linhas": [
+          "Olha o Milênio, 30/11"
+        ]
+      }
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos-app/2026-11-30-dad22935.jpg",
+      "dur": 3.2,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "foco": [
+        573,
+        545
+      ],
+      "circulo": {
+        "t": 0.8,
+        "pos": [
+          573,
+          545
+        ],
+        "tam": [
+          900,
+          250
+        ]
+      },
+      "textos": [
+        {
+          "t": 0.1,
+          "estilo": "medio",
+          "texto": "Integral 297 g:",
+          "pos": [
+            70,
+            1560
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        },
+        {
+          "t": 0.3,
+          "estilo": "giga",
+          "texto": "R$ 14,85",
+          "pos": [
+            70,
+            1700
+          ],
+          "alinhar": "esq"
+        },
+        {
+          "t": 0.9,
+          "estilo": "sub",
+          "texto": "Milênio, 30/11",
+          "pos": [
+            70,
+            1830
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        }
+      ]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos-app/2026-11-30-dad22935.jpg",
+      "dur": 3.2,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "foco": [
+        573,
+        1035
+      ],
+      "circulo": {
+        "t": 0.8,
+        "pos": [
+          600,
+          1035
+        ],
+        "tam": [
+          900,
+          250
+        ]
+      },
+      "textos": [
+        {
+          "t": 0.1,
+          "estilo": "medio",
+          "texto": "Original 297 g:",
+          "pos": [
+            70,
+            220
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        },
+        {
+          "t": 0.3,
+          "estilo": "giga",
+          "texto": "R$ 14,85",
+          "pos": [
+            70,
+            380
+          ],
+          "alinhar": "esq"
+        },
+        {
+          "t": 0.9,
+          "estilo": "sub",
+          "texto": "Milênio, 30/11",
+          "pos": [
+            70,
+            510
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        }
+      ]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos-app/2026-11-30-dad22935.jpg",
+      "dur": 3.2,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "foco": [
+        573,
+        1350
+      ],
+      "circulo": {
+        "t": 0.8,
+        "pos": [
+          600,
+          1345
+        ],
+        "tam": [
+          900,
+          250
+        ]
+      },
+      "textos": [
+        {
+          "t": 0.1,
+          "estilo": "medio",
+          "texto": "Muito Fit 297 g:",
+          "pos": [
+            70,
+            220
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        },
+        {
+          "t": 0.3,
+          "estilo": "giga",
+          "texto": "R$ 14,85",
+          "pos": [
+            70,
+            380
+          ],
+          "alinhar": "esq"
+        },
+        {
+          "t": 0.9,
+          "estilo": "sub",
+          "texto": "Milênio, 30/11",
+          "pos": [
+            70,
+            510
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        }
+      ]
+    },
+    {
+      "tipo": "fundo",
+      "dur": 3.4,
+      "textos": [
+        {
+          "t": 0.1,
+          "estilo": "grande",
+          "texto": "Mesmo preço",
+          "pos": [
+            540,
+            660
+          ],
+          "tam": 96
+        },
+        {
+          "t": 0.4,
+          "estilo": "grande",
+          "texto": "**nas 3 versões.**",
+          "pos": [
+            540,
+            790
+          ],
+          "tam": 96
+        }
+      ],
+      "caixa": {
+        "t": 1.2,
+        "y": 1040,
+        "linhas": [
+          "Leva a que a casa gosta"
+        ]
+      }
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos-app/2026-11-30-435ddcab.jpg",
+      "dur": 3.4,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "foco": [
+        580,
+        1450
+      ],
+      "circulo": {
+        "t": 0.8,
+        "pos": [
+          580,
+          1450
+        ],
+        "tam": [
+          820,
+          300
+        ]
+      },
+      "textos": [
+        {
+          "t": 0.1,
+          "estilo": "medio",
+          "texto": "E de sobremesa:",
+          "pos": [
+            70,
+            220
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        },
+        {
+          "t": 0.3,
+          "estilo": "giga",
+          "texto": "**R$ 8,50**",
+          "pos": [
+            70,
+            380
+          ],
+          "alinhar": "esq"
+        },
+        {
+          "t": 0.9,
+          "estilo": "sub",
+          "texto": "Bis Branco 100 g, Milênio, 30/11",
+          "pos": [
+            70,
+            510
+          ],
+          "alinhar": "esq",
+          "efeito": "fade"
+        }
+      ]
+    },
+    {
+      "tipo": "fundo",
+      "dur": 3.0,
+      "textos": [
+        {
+          "t": 0.1,
+          "estilo": "grande",
+          "texto": "Viu preço novo?",
+          "pos": [
+            540,
+            700
+          ],
+          "tam": 96
+        },
+        {
+          "t": 0.3,
+          "estilo": "grande",
+          "texto": "**Registra no app.**",
+          "pos": [
+            540,
+            820
+          ],
+          "tam": 96
+        }
+      ]
+    },
+    {
+      "tipo": "fim",
+      "dur": 5.0,
+      "titulo": [
+        "Comenta o lanche",
+        "de domingo",
+        "**aí de casa.**"
+      ],
+      "aviso": "Preços informados pela comunidade em 30/11/2026; podem variar."
+    }
+  ]
+}
