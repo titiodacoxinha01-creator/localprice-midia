@@ -1,5 +1,44 @@
 [
  {
+  "id": "dad22935-69f4-4e3b-b019-b741de74b604",
+  "arquivo": "2026-11-30-dad22935.jpg",
+  "data": "2026-11-30",
+  "produto": "Rap10 Original Rap10 297 g",
+  "mercado": "Milênio Supermercado",
+  "bairro": "Jardim Independente I",
+  "observacao": null,
+  "preco": 14.85,
+  "verificado": false,
+  "verificacoes": 0,
+  "url": "https://uxocshuyrpfyqqauvlfv.supabase.co/storage/v1/object/public/product-images/5c5e3a4b-b18d-4b3d-9d3b-f74d07c2713c/prices/1796071662253-z3ttsm3qwwr.jpg"
+ },
+ {
+  "id": "d09a215c-cd01-49b3-94eb-3cda5277225d",
+  "arquivo": "2026-11-30-d09a215c.jpg",
+  "data": "2026-11-30",
+  "produto": "Pão de hambúrguer brioche",
+  "mercado": "Milênio Supermercado",
+  "bairro": "Jardim Independente I",
+  "observacao": null,
+  "preco": 13.0,
+  "verificado": false,
+  "verificacoes": 0,
+  "url": "https://uxocshuyrpfyqqauvlfv.supabase.co/storage/v1/object/public/product-images/5c5e3a4b-b18d-4b3d-9d3b-f74d07c2713c/prices/1796071591234-2ie9bkgrq34.jpg"
+ },
+ {
+  "id": "435ddcab-c685-4eff-a165-fec7739120c1",
+  "arquivo": "2026-11-30-435ddcab.jpg",
+  "data": "2026-11-30",
+  "produto": "Choc Branco Bis 100 g",
+  "mercado": "Milênio Supermercado",
+  "bairro": "Jardim Independente I",
+  "observacao": null,
+  "preco": 8.5,
+  "verificado": false,
+  "verificacoes": 0,
+  "url": "https://uxocshuyrpfyqqauvlfv.supabase.co/storage/v1/object/public/product-images/5c5e3a4b-b18d-4b3d-9d3b-f74d07c2713c/prices/1796071535353-kqvd3jsj4ed.jpg"
+ },
+ {
   "id": "2cd49d8b-2366-4404-ab13-e977daa1d289",
   "arquivo": "2026-11-23-2cd49d8b.jpg",
   "data": "2026-11-23",
