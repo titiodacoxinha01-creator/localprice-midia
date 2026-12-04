@@ -28,6 +28,7 @@ Leia antes de planejar. Não repita tema, produto principal ou formato de capa d
 | 10/12 | Encarte (conta por quilo) | Flocão 400 g x 500 g: olha o peso | Sinhá 400 g R$ 2,19 (Mix, 27/08) = 5,48/kg; Amafil 500 g R$ 4,25 (Campeiro, 11/09) = 8,50/kg; Bonoflokos 400 g R$ 0,99 oferta (Mix, 30/08) = 2,48/kg |
 
 ## Lições
+- 04/12/2026: o Guilherme definiu o "reel em cena" (estudio/cena.py, ambiente de supermercado, informação num cartaz pendurado ou no celular na mão) como padrão de todos os reels. Refeitos: reel do Rap10 (06/12) e Shorts de 08/12 (ceia) e 10/12 (flocão).
 - 04/12/2026: refeitos no padrão Vitrine os posts de 04/12 (pimentão: comparar + cartoes), 06/12 (reel Rap10 na paleta nova), 08/12 (ceia: selos, verde, alerta) e 10/12 (flocão: comparar, cartoes, verde); mídia em midia/2026-12/v2.
 - 04/12/2026: o Guilherme definiu o padrão Vitrine (estilo D) como padrão de todas as publicações (ver LEIAME). Daqui em diante, carrosséis e posts em `"estilo": "vitrine"`; reels na paleta verde/limão.
 - Sempre confira a etiqueta na foto: cadastros errados já trocaram marca (feijão Da Casa x Tia Dora, açúcar Cauaxi x Itajá, óleo Concórdia x ABC), tamanho (água sanitária 1 L x 2 L, ovos 20 x 30) e preço de atacado x varejo.

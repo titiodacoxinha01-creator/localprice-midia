@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-06-reel-rap10-cena",
+ "dur": 14,
+ "camera": "aproxima",
+ "objeto": {
+  "tipo": "cartaz"
+ },
+ "cartaz": {
+  "selo": "Milênio · 30/11",
+  "titulo": "Rap10 integral\n**custa mais caro?**",
+  "destacar_primeiro": false,
+  "itens": [
+   {
+    "foto": "2026-11-30-dad22935.jpg",
+    "foco": "50% 45%",
+    "rotulo": "Integral, Original ou Muito Fit 297 g",
+    "preco": "R$ 14,85",
+    "nota": "cada um, mesmo preço"
+   },
+   {
+    "foto": "2026-11-30-435ddcab.jpg",
+    "foco": "50% 45%",
+    "rotulo": "E pra sobremesa: Bis Branco 100 g",
+    "preco": "R$ 8,50",
+    "nota": "no mesmo mercado"
+   }
+  ],
+  "nota": "Preços fotografados por um vizinho no LocalPrice em 30/11/2026; podem variar.",
+  "cta": "Compare no app"
+ },
+ "hud": {
+  "titulo": "Rap10 no Milênio",
+  "sub": "Integral, Original ou Muito Fit: R$ 14,85 cada.",
+  "icones": [
+   [
+    "camera",
+    "Foto da etiqueta"
+   ],
+   [
+    "pino",
+    "Milênio, 30/11"
+   ],
+   [
+    "check",
+    "Mesmo preço"
+   ]
+  ]
+ },
+ "aviso": "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira. Preços da comunidade em 30/11/2026; podem variar."
+}

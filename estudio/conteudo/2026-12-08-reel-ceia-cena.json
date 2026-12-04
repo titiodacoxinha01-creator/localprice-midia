@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-08-reel-ceia-cena",
+ "dur": 14,
+ "camera": "passeio",
+ "objeto": {
+  "tipo": "celular"
+ },
+ "celular": {
+  "tela": {
+   "tipo": "itens",
+   "lista": "Ceia de Natal",
+   "itens": [
+    {
+     "nome": "Arroz Andorinha 1 kg",
+     "nota": "R$ 4,69 · Primavera II · 21/11"
+    },
+    {
+     "nome": "Maionese Quero 1,02 kg",
+     "nota": "R$ 11,49 · Mix Mateus · 10/11"
+    },
+    {
+     "nome": "Farofa"
+    },
+    {
+     "nome": "Frango assado"
+    }
+   ]
+  }
+ },
+ "hud": {
+  "titulo": "O que não pode faltar na sua ceia?",
+  "sub": "Monte a lista no app e veja quanto custa cada item.",
+  "icones": [
+   [
+    "lista",
+    "Lista da ceia"
+   ],
+   [
+    "sino",
+    "Alerta de queda de preço"
+   ],
+   [
+    "camera",
+    "Preços da comunidade"
+   ]
+  ]
+ },
+ "aviso": "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira. Preços da comunidade em 10/11 e 21/11/2026; podem variar.",
+ "foco_desfoque": [
+  [
+   0,
+   0.15
+  ],
+  [
+   3,
+   0.55
+  ],
+  [
+   10,
+   0.7
+  ],
+  [
+   14,
+   0.3
+  ]
+ ]
+}

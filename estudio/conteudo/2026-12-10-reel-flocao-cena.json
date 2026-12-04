@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-10-reel-flocao-cena",
+ "dur": 14,
+ "camera": "aproxima",
+ "objeto": {
+  "tipo": "cartaz",
+  "x": -80
+ },
+ "cartaz": {
+  "selo": "Compare pelo quilo",
+  "titulo": "400 g ou 500 g?\n**Olha o peso!**",
+  "itens": [
+   {
+    "foto": "2026-08-27-652a39c4.jpg",
+    "foco": "50% 25%",
+    "rotulo": "Sinhá 400 g · Mix Mateus",
+    "preco": "R$ 5,48/kg",
+    "nota": "R$ 2,19 o pacote · 27/08"
+   },
+   {
+    "foto": "2026-09-11-36f00b0a.jpg",
+    "foco": "50% 75%",
+    "rotulo": "Amafil 500 g · Campeiro",
+    "preco": "R$ 8,50/kg",
+    "nota": "R$ 4,25 o pacote · 11/09"
+   }
+  ],
+  "nota": "Marcas, tamanhos e datas diferentes. Preços da comunidade; podem variar.",
+  "cta": "Compare no app"
+ },
+ "hud": {
+  "titulo": "Flocão: olha o peso",
+  "sub": "400 g × 2,5 ou 500 g × 2 dá o preço do quilo.",
+  "icones": [
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ],
+   [
+    "pino",
+    "Mix Mateus e Campeiro"
+   ],
+   [
+    "check",
+    "Conta pelo quilo"
+   ]
+  ]
+ },
+ "aviso": "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira. Preços da comunidade em 27/08 e 11/09/2026; podem variar."
+}

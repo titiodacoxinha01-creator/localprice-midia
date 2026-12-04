@@ -87,7 +87,22 @@ Toda página é um cartão do perfil @localprice1 e aceita `texto` (`grande: fal
 | `campo` | `placeholder`, `botao` (caixa de comentário desenhada) |
 | `cta` | fundo verde |
 
-## Reel: cenas
+## Reel em cena (padrão de todos os reels desde 04/12/2026)
+
+Modelo: vídeo de referência enviado pelo Guilherme em 04/12/2026 (câmera passeando num hortifrúti, cartaz pendurado no teto, fundo desfocado, texto discreto no canto com efeito de digitação, ícones e trilha). Todo reel novo sai do `estudio/cena.py`, sempre em ambiente de supermercado:
+
+    python3 -I estudio/cena.py estudio/conteudo/<id>.json      # ~13 min para 14 s; gera <id>.mp4 e quadros.png
+
+- O ambiente é um hortifrúti em 3D montado com fotos reais dos mercados de Altamira (texturas em `estudio/assets/ambiente/`, recortadas das fotos do app, sem pessoas nem etiquetas). A lente desfoca o fundo quando a câmera chega perto da informação.
+- A informação do LocalPrice aparece dentro da cena, de forma natural:
+  - `"objeto": {"tipo": "cartaz"}`: cartaz pendurado no teto (campos em `cartaz`: `selo`, `titulo` em 2 linhas curtas, `itens` = 2 fotos reais com `rotulo`, `preco`, `nota`, `foco`; `nota`, `cta`, `destacar_primeiro`).
+  - `"objeto": {"tipo": "celular"}`: ponto de vista de quem faz as compras, com o celular na mão e o app aberto (`celular.tela` igual à tela do padrão Vitrine: `listas`, `itens`, `comparar`, `alerta`).
+- `camera`: `aproxima` (chega de frente no cartaz) ou `passeio` (vem andando pelo corredor de lado). `dur` (padrão 15), `foco_desfoque` (força do desfoque no tempo), `balanco` do cartaz.
+- `hud`: `titulo` (aparece digitando), `sub`, `icones` (3 pares [ícone, legenda]; ícones de vitrine.py: camera, pino, check, lista, sino, carrinho...).
+- `aviso`: sempre "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira." + datas dos preços.
+- Varie: alterne cartaz e celular, `aproxima` e `passeio`, e os produtos das fotos. O `video.py` antigo (fotos em tela cheia) só se o Guilherme pedir.
+
+## Reel: cenas (motor antigo, video.py)
 
 Campos gerais: `id`, `foto` (em `assets/fotos/`), `voz` (em `assets/vozes/`), `cenas`.
 
