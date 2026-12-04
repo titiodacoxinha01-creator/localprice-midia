@@ -1,0 +1,36 @@
+{
+ "id": "vitrine-verde",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "verde",
+   "titulo": "Achou um bom preço?\nDivide com a vizinhança.",
+   "sub": "Fotografe a etiqueta e ajude Altamira a economizar.",
+   "tela": {
+    "tipo": "listas",
+    "listas": [
+     {
+      "nome": "Feira da semana",
+      "itens": 8,
+      "quando": "hoje"
+     },
+     {
+      "nome": "Churrasco de domingo",
+      "itens": 6,
+      "quando": "há 2 dias"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-11-21-e01a30bd.jpg",
+     "foco": "center 50%",
+     "rotulo": "Arroz Andorinha T3 1 kg",
+     "preco": "R$ 4,69",
+     "nota": "Primavera II, 21/11"
+    }
+   ],
+   "fonte": "Exemplo com preços reais informados pela comunidade; podem variar."
+  }
+ ]
+}

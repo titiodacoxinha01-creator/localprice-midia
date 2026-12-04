@@ -1,0 +1,45 @@
+{
+ "id": "vitrine-comparar",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "comparar",
+   "titulo": "Compare antes\nde encher\no carrinho.",
+   "sub": "A manga Tommy saiu\n**R$ 2,90 mais barata** no quilo.",
+   "cta": "Compare no app",
+   "etiquetas": [
+    {
+     "foto": "2026-10-22-6b753dce.jpg",
+     "foco": "center 35%",
+     "mercado": "Mix Mateus",
+     "preco": "R$ 9,99/kg",
+     "nota": "oferta, 22/10"
+    },
+    {
+     "foto": "2026-09-29-f6f29783.jpg",
+     "foco": "center 55%",
+     "mercado": "Primavera II",
+     "preco": "R$ 12,89/kg",
+     "nota": "29/09"
+    }
+   ],
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Manga Tommy (kg)",
+    "mercados": [
+     {
+      "nome": "Mix Mateus",
+      "nota": "oferta · 22/10",
+      "preco": "R$ 9,99"
+     },
+     {
+      "nome": "Primavera II",
+      "nota": "29/09",
+      "preco": "R$ 12,89"
+     }
+    ]
+   },
+   "fonte": "Preços informados pela comunidade; podem variar."
+  }
+ ]
+}

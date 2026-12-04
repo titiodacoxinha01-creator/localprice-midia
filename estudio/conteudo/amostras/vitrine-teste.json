@@ -1,0 +1,89 @@
+{
+ "id": "vitrine-teste",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "selos",
+   "titulo": "Economize junto\ncom sua comunidade.",
+   "sub": "Compare preços de supermercado em Altamira.",
+   "tela": {
+    "tipo": "listas",
+    "listas": [
+     {
+      "nome": "Compras do mês",
+      "itens": 13,
+      "quando": "há 5 dias"
+     }
+    ]
+   },
+   "selos": [
+    {
+     "texto": "Listas de\ncompras",
+     "icone": "carrinho"
+    },
+    {
+     "texto": "Alertas\nde queda\nde preço",
+     "icone": "sino"
+    }
+   ],
+   "cartoes": [
+    {
+     "foto": "2026-11-18-26300258.jpg",
+     "rotulo": "Limão taiti",
+     "preco": "R$ 11,19/kg",
+     "nota": "Primavera II, 18/11"
+    }
+   ]
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "Lista do fim de\nsemana pronta?",
+   "sub": "Ative os alertas de queda de preço.",
+   "tela": {
+    "tipo": "alerta",
+    "alertas": [
+     {
+      "titulo": "Azeite Andorinha 500 ml baixou",
+      "texto": "R$ 28,90 · Mix Mateus"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-11-10-a07ce12b.jpg",
+     "seta": "baixo",
+     "rotulo": "Azeite 500 ml",
+     "preco": "R$ 28,90"
+    },
+    {
+     "foto": "2026-10-22-6b753dce.jpg",
+     "rotulo": "Manga Tommy",
+     "preco": "R$ 9,99/kg"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Mesmo produto,\npreços diferentes.",
+   "sub": "Manga Tommy, o quilo:",
+   "cartoes": [
+    {
+     "foto": "2026-10-22-6b753dce.jpg",
+     "rotulo": "Mix Mateus (oferta, 22/10)",
+     "preco": "R$ 9,99"
+    },
+    {
+     "foto": "2026-09-29-f6f29783.jpg",
+     "rotulo": "Primavera II (29/09)",
+     "preco": "R$ 12,89"
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Compare antes\nde comprar.",
+   "sub": "Cadastro grátis, feito em Altamira.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

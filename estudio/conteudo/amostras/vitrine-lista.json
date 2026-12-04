@@ -1,0 +1,51 @@
+{
+ "id": "vitrine-lista",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "lista",
+   "titulo": "Monte sua lista.\nA gente avisa quando\n**o preço cair.**",
+   "sub": "Compare preços em Altamira e economize junto.",
+   "fundo": "2026-10-02-6fcba6dc.jpg",
+   "tela": {
+    "tipo": "listas",
+    "listas": [
+     {
+      "nome": "Churrasco de domingo",
+      "itens": 6,
+      "quando": "há 2 dias"
+     },
+     {
+      "nome": "Compras do mês",
+      "itens": 13,
+      "quando": "há 5 dias"
+     },
+     {
+      "nome": "Ceia de Natal",
+      "itens": 9,
+      "quando": "hoje"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-11-10-a07ce12b.jpg",
+     "foco": "center 40%",
+     "seta": "baixo",
+     "rotulo": "Azeite Andorinha 500 ml",
+     "preco": "R$ 28,90",
+     "nota": "era R$ 40,45 (maio)"
+    },
+    {
+     "foto": "2026-10-19-3543db57.jpg",
+     "foco": "center 60%",
+     "seta": "baixo",
+     "rotulo": "Cenoura",
+     "preco": "R$ 6,99/kg",
+     "nota": "era R$ 9,99"
+    }
+   ],
+   "fonte": "Preços da comunidade: azeite no Mix Mateus (09/05 e 10/11, oferta); cenoura no Primavera II (29/09 e 19/10). Podem variar."
+  }
+ ]
+}

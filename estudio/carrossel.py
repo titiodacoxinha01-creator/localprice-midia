@@ -6,7 +6,7 @@ Uso:
 Saída em estudio/saida/<id>/: <id>-01.jpg ... , folha.png (conferência) e, com --short, <id>-short.mp4.
 A conferência automática para com erro se algum texto sair da arte ou não couber.
 
-Estilos: "encarte" (A, comparações e contas) e "print" (B, perguntas e opinião).
+Estilos: "vitrine" (D, padrão desde dez/2026, ver vitrine.py), "encarte" (A, comparações e contas) e "print" (B, perguntas e opinião).
 Marcação nos textos: **destaque** (vermelho no encarte, marca-texto no print), ==marca-texto==, quebra de linha com \n.
 Veja estudio/LEIAME.md para todos os tipos de página.
 """
@@ -204,8 +204,13 @@ def print_slide(s, i, n, g):
 
 def montar_html(g):
     est = g["estilo"]; n = len(g["paginas"])
-    f = encarte_slide if est == "encarte" else print_slide
-    css = _fontes(CSS_BASE + (CSS_ENCARTE if est == "encarte" else CSS_PRINT))
+    if est == "vitrine":
+        sys.path.insert(0, AQUI); import vitrine
+        f = lambda s, i, n, g: vitrine.slide(s, i, n, g, img)
+        css = _fontes(CSS_BASE + vitrine.CSS)
+    else:
+        f = encarte_slide if est == "encarte" else print_slide
+        css = _fontes(CSS_BASE + (CSS_ENCARTE if est == "encarte" else CSS_PRINT))
     corpo = "\n".join(f(s, i + 1, n, g) for i, s in enumerate(g["paginas"]))
     ajuste = """<script>document.fonts.ready.then(() => document.querySelectorAll('.caixa').forEach(c => {
   let t = parseFloat(getComputedStyle(c).fontSize);
@@ -220,10 +225,12 @@ CONFERE = """() => {
     const pr = p.getBoundingClientRect();
     p.querySelectorAll('*').forEach(e => {
       const r = e.getBoundingClientRect(); if (!r.width || !r.height) return;
+      if (e.classList.contains('deco')) return;  // fundo decorativo que sangra de propósito
       const txt = (e.innerText || '').trim().slice(0, 40);
       if (r.left < pr.left - 2 || r.right > pr.right + 2 || r.top < pr.top - 2 || r.bottom > pr.bottom + 2)
         erros.push(`página ${i + 1}: sai da arte -> ${e.tagName.toLowerCase()} "${txt}"`);
       const cs = getComputedStyle(e);
+      if (cs.textOverflow === 'ellipsis') return;  // corte proposital com reticências (nomes na tela do app)
       if (e.scrollWidth > e.clientWidth + 3 && (cs.overflow !== 'visible' || cs.whiteSpace === 'nowrap' || e.children.length === 0 || e.tagName === 'B'))
         erros.push(`página ${i + 1}: texto cortado na largura -> "${txt}"`);
     });

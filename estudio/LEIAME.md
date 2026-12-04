@@ -37,6 +37,33 @@ git add midia estudio/conteudo && git commit -m "..." && git push    # branch gh
 | `aviso` | Rodapé de todas as páginas: "Valores ilustrativos" ou "Preços da comunidade em DD/MM/AAAA". Uma página pode ter o seu próprio `aviso` |
 | `paginas` | Lista de páginas (abaixo). A primeira mostra "Arrasta pro lado", as outras a numeração n/N |
 
+## Padrão Vitrine (estilo D) — padrão de todas as publicações desde dez/2026
+
+Definido a partir de 6 peças de referência enviadas pelo Guilherme em 04/12/2026. Use `"estilo": "vitrine"` em todo carrossel e post novo. Encarte e Print só quando o pedido for explicitamente esse formato.
+
+**Visual**
+- Paleta: verde-escuro `#0B5D3B` (títulos), verde-folha `#17834F` (fundo verde, botões), verde-limão `#CDF564` (destaques, selos, CTA, faíscas), fundo claro `#F5F6F2`. Fotos e telas trazem o resto da cor.
+- Letra: Figtree 800 nos títulos (88 px, entrelinha 1.0, espaçamento -3 px) e Figtree 500 no subtítulo. Na tela do app, Nunito e Inter, como no app.
+- Composição: título grande no alto (2 ou 3 linhas curtas, frase de efeito), subtítulo de uma linha, celular com a tela do app inclinado de 4 a 7 graus, cartões brancos flutuantes com fotos reais de etiquetas, selos arredondados verde e limão, três traços limão de "brilho", logo colorido no canto inferior esquerdo (sobre fundo claro ou numa pílula branca), CTA em pílula limão.
+- `**texto**` fica verde-folha no fundo claro e limão no fundo verde.
+
+**Tipos de página** (campos comuns: `titulo`, `sub`, `fonte` = nota de origem e datas dos preços)
+- `lista`: título à esquerda, foto real desfocada no fundo (`fundo`), celular à direita, até 2 `cartoes`.
+- `selos`: título central, celular no meio, `selos` (2: `texto`, `icone`), 1 cartão.
+- `verde`: fundo verde, título branco, subtítulo limão, celular à esquerda, 1 ou 2 cartões à direita.
+- `comparar`: metade de cima com duas fotos reais de etiquetas e `etiquetas` (`foto`, `foco`, `mercado`, `preco`, `nota`), metade de baixo com título, subtítulo e `cta`; celular à direita.
+- `alerta`: título central com faíscas, celular com notificações, sinos limão, até 2 cartões.
+- `cartoes`: página interna com título e 2 cartões grandes.
+- `cta`: última página, fundo verde, chamada, pílula limão e logo.
+
+**Cartão** (`cartoes`): `foto` (arquivo de fotos-app), `foco` (posição CSS, ex. "center 40%"), `rotulo`, `preco`, `nota`, `seta` ("baixo" = bolha limão com seta; só quando o preço de fato caiu, com as duas datas na nota).
+
+**Tela do app** (`tela`): `{"tipo": "listas", "listas": [{nome, itens, quando}]}`, `{"tipo": "comparar", "produto", "mercados": [{nome, nota, preco}]}` (o mais barato primeiro) ou `{"tipo": "alerta", "alertas": [{titulo, texto}]}`. A tela imita o app real (listas, Onde comprar, alertas de preço existem no app); preço na tela só com dado real.
+
+**Honestidade no novo padrão**: as referências usam pessoas e etiquetas geradas por IA e preços de exemplo ("Supermercado A R$ 24,90"). Aqui os preços são sempre reais, conferidos na foto, com data. Pessoas só se o Guilherme mandar a imagem pronta; imagem gerada por IA vai marcada como IA na rede.
+
+**Reels** seguem a mesma paleta: destaque limão, texto verde-escuro sobre limão, Figtree ExtraBold nos títulos, cartão final verde-folha com a etiqueta branca do logo.
+
 ## Páginas do Encarte (estilo A)
 
 Toda página aceita `faixa` (tarja vermelha), `titulo`, `linhas` (caixa branca), `selo` (selo preto girado; `selo_vermelho: true` para vermelho) e `aviso`.
