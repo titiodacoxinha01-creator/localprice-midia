@@ -1,43 +1,122 @@
 {
-  "id": "2026-12-08-ceia-natal",
-  "estilo": "print",
-  "paginas": [
+ "id": "2026-12-08-ceia-natal",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "selos",
+   "titulo": "O que não pode faltar\nna sua ceia?",
+   "sub": "Comenta aqui e arrasta pra ver a nossa lista.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Ceia de Natal",
+    "itens": [
+     {
+      "nome": "Arroz",
+      "nota": "1 kg"
+     },
+     {
+      "nome": "Farofa"
+     },
+     {
+      "nome": "Frango assado"
+     },
+     {
+      "nome": "Salada de maionese"
+     }
+    ]
+   },
+   "selos": [
     {
-      "tipo": "post",
-      "texto": "O que ==não pode faltar== na sua ceia de Natal?",
-      "sub": "Comenta aqui. Arrasta pra ver a lista que a gente começou.",
-      "meta": ["Pergunta da semana", "Ceia 2026"]
+     "texto": "Lista\nda ceia",
+     "icone": "carrinho"
     },
     {
-      "tipo": "lista",
-      "texto": "Na ceia aqui de casa não falta:",
-      "grande": false,
-      "itens": [
-        "Arroz",
-        "Farofa",
-        "Frango assado",
-        "Salada de maionese"
-      ],
-      "falta": "E na sua?"
-    },
-    {
-      "tipo": "campo",
-      "texto": "Qual item da ceia ==mais pesa no bolso?==",
-      "grande": false,
-      "placeholder": "Aqui em casa é o...",
-      "botao": "Publicar"
-    },
-    {
-      "tipo": "post",
-      "texto": "Antes de comprar, ==olha o preço no app==",
-      "grande": false,
-      "sub": "Viu o item na prateleira? Tira foto da etiqueta: o app lê o produto e o preço, e o vizinho fica sabendo onde está mais barato."
-    },
-    {
-      "tipo": "cta",
-      "texto": "Manda pra quem ==vai fazer a ceia.==",
-      "sub": "E comenta o item que não pode faltar.",
-      "meta": ["Cadastro grátis", "localprice.com.br"]
+     "texto": "Alertas\nde queda\nde preço",
+     "icone": "sino"
     }
-  ]
+   ],
+   "cartoes": [
+    {
+     "foto": "2026-11-21-e01a30bd.jpg",
+     "foco": "50% 55%",
+     "rotulo": "Arroz Andorinha 1 kg",
+     "preco": "R$ 4,69",
+     "nota": "Primavera II, 21/11"
+    }
+   ],
+   "fonte": "Preço informado pela comunidade em 21/11/2026; pode variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Qual item da ceia\nmais pesa no bolso?",
+   "sub": "Comenta: aqui em casa é o...",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Ceia de Natal",
+    "itens": [
+     {
+      "nome": "Arroz"
+     },
+     {
+      "nome": "Farofa"
+     },
+     {
+      "nome": "Frango assado"
+     },
+     {
+      "nome": "Salada de maionese"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-11-10-9bf9b3c5.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Maionese Quero 1,02 kg",
+     "preco": "R$ 11,49",
+     "nota": "Mix Mateus, oferta, 10/11"
+    }
+   ],
+   "fonte": "Preço informado pela comunidade em 10/11/2026; pode variar."
+  },
+  {
+   "tipo": "alerta",
+   "titulo": "Antes de comprar,\nolha o preço no app.",
+   "sub": "Tira foto da etiqueta: o app lê o produto e o preço.",
+   "tela": {
+    "tipo": "alerta",
+    "alertas": [
+     {
+      "titulo": "Arroz Andorinha 1 kg",
+      "texto": "R$ 4,69 · Primavera II · 21/11"
+     },
+     {
+      "titulo": "Maionese Quero 1,02 kg",
+      "texto": "R$ 11,49 · Mix Mateus · 10/11"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-11-21-e01a30bd.jpg",
+     "foco": "50% 55%",
+     "rotulo": "Arroz 1 kg",
+     "preco": "R$ 4,69"
+    },
+    {
+     "foto": "2026-11-10-9bf9b3c5.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Maionese",
+     "preco": "R$ 11,49"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 10/11 e 21/11/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Manda pra quem\nvai fazer a ceia.",
+   "sub": "E comenta o item que não pode faltar.",
+   "cta": "localprice.com.br"
+  }
+ ]
 }

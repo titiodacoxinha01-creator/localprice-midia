@@ -65,7 +65,7 @@ def _nav():
     return f'<div class="nav">{"".join(out)}</div>'
 
 def tela(t, img):
-    """t = {"tipo": "listas"|"comparar"|"alerta", ...}. Sempre com dados reais (ou rótulos genéricos)."""
+    """t = {"tipo": "listas"|"itens"|"comparar"|"alerta", ...}. Sempre com dados reais (ou rótulos genéricos)."""
     tipo = t.get("tipo", "listas")
     if tipo == "listas":
         cores = ["#4F8B5A", "#1084B2", "#E7A93A", "#EF4343"]
@@ -86,6 +86,12 @@ def tela(t, img):
                           f'<span>{html.escape(m.get("nota", ""))}</span></div><strong>{md(m["preco"])}</strong></div>')
         corpo = (f'<div class="tt"><div><h4>Onde comprar</h4><p>{html.escape(t.get("produto", ""))}</p></div></div>'
                  f'<div class="selinho">{ico("check", 14, "#fff", 3)} mais barato primeiro</div>{"".join(linhas)}')
+    elif tipo == "itens":
+        its = "".join(
+            f'<div class="lcard"><div class="nic">{ico("check", 18, VD, 3)}</div><div class="lt"><b>{html.escape(i["nome"])}</b>'
+            f'<span>{md(i.get("nota", ""))}</span></div></div>' for i in t["itens"])
+        corpo = (f'<div class="tt"><div><h4>{html.escape(t.get("lista", "Minha lista"))}</h4><p>{len(t["itens"])} itens</p></div>'
+                 f'<span class="btn">{ico("mais", 15, "#fff", 2.8)} Item</span></div>{its}')
     elif tipo == "alerta":
         ns = "".join(
             f'<div class="ncard"><div class="nic">{ico("baixo", 18, VD, 2.8)}</div><div class="lt"><b>{md(a["titulo"])}</b>'
