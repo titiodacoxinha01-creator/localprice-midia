@@ -46,5 +46,7 @@
    ]
   ]
  },
- "aviso": "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira. Preços da comunidade em 27/08 e 11/09/2026; podem variar."
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 27/08 e 11/09/2026; podem variar.",
+ "cenario": "mercearia",
+ "cenario_inicio": 0
 }

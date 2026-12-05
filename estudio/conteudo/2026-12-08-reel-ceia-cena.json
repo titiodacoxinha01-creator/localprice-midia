@@ -45,7 +45,7 @@
    ]
   ]
  },
- "aviso": "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira. Preços da comunidade em 10/11 e 21/11/2026; podem variar.",
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 10/11 e 21/11/2026; podem variar.",
  "foco_desfoque": [
   [
    0,
@@ -63,5 +63,7 @@
    14,
    0.3
   ]
- ]
+ ],
+ "cenario": "hortifruti",
+ "cenario_inicio": 0
 }

@@ -89,6 +89,7 @@ body.modo-fundo .placa, body.modo-fundo #hud, body.modo-fundo #fim, body.modo-fu
 .celobj { position: relative; width: 440px; transform: scale(1.5); transform-origin: 50% 0; }
 body.modo-fundo #obj { visibility: hidden; }
 body.pov #hud { bottom: auto; top: 110px; }
+#obj.flut { position: absolute; transform-origin: 50% 0; z-index: 7; filter: drop-shadow(0 30px 50px rgba(0,0,0,.45)); }
 #obj.pov { position: absolute; left: 320px; top: 430px; z-index: 7; filter: drop-shadow(0 40px 60px rgba(0,0,0,.55)); }
 .celobj .cel { position: relative !important; }
 /* camada de texto, como no modelo */
@@ -124,6 +125,7 @@ function face(x, y, z, w, h, rx, ry, cls, extra) {
 // ---------- mundo (unidades em px; y para baixo; câmera olha para -z)
 const TEX = D.texturas; let k = 0;
 const MESA = 330, CHAO = 660, TETO = -1150;
+if (!D.plate) {
 const ZMIN = -5200, ZMAX = 900, PASSO = 330;
 face(0, TETO, (ZMIN + ZMAX) / 2, 3200, ZMAX - ZMIN, -90, 0, 'teto');
 face(0, CHAO, (ZMIN + ZMAX) / 2, 3200, ZMAX - ZMIN, 90, 0, 'chao');
@@ -142,12 +144,19 @@ for (const lado of [-1, 1]) {
     face(lado * 285, MESA + 150, z, 330, 340, 0, lado * 90, 'wood');                      // lateral da banca no corredor
   }
 }
+}
 // ---------- objeto com a informação (cartaz pendurado ou celular)
 const P = D.objeto; const placa = document.createElement('div'); placa.className = 'placa'; cam.appendChild(placa);
 const obj = document.getElementById('obj');
-if (P.pov) { obj.classList.add('pov'); document.body.classList.add('pov'); } else { placa.appendChild(obj); obj.style.position = 'absolute'; }
+if (P.pov) { obj.classList.add('pov'); document.body.classList.add('pov'); }
+else if (D.plate) {   // cenário filmado: o cartaz é desenhado na tela e "chega perto" junto com a câmera do vídeo
+  obj.classList.add('flut');
+  for (const sx of [-1, 1]) { const c = document.createElement('div'); c.className = 'corda';
+    Object.assign(c.style, { position: 'absolute', width: '5px', height: '3000px', left: (obj.offsetWidth / 2 + sx * obj.offsetWidth * 0.36 - 2) + 'px', top: '-3000px' }); obj.appendChild(c); }
+}
+else { placa.appendChild(obj); obj.style.position = 'absolute'; }
 const OW = obj.offsetWidth, OH = obj.offsetHeight;
-if (!P.pov) { obj.style.left = (-OW / 2) + 'px'; obj.style.top = (P.y - TETO) + 'px'; }
+if (!P.pov && !D.plate) { obj.style.left = (-OW / 2) + 'px'; obj.style.top = (P.y - TETO) + 'px'; }
 if (P.cordas) for (const s of [-1, 1]) {
   const c = document.createElement('div'); c.className = 'corda';
   Object.assign(c.style, { position: 'absolute', width: '4px', height: (P.y - TETO) + 'px', left: (s * OW * 0.36 - 2) + 'px', top: '0px' });
@@ -167,7 +176,12 @@ function chave(arr, t) {           // arr = [[t, v], ...] com valores numéricos
 const hud = { t: document.querySelector('#hud .t'), s: document.querySelector('#hud .s'), i: document.querySelector('#hud .ics') };
 const fim = document.getElementById('fim');
 window.setT = function (t) {
-  const [cx, cy, cz, yaw, pitch] = chave(D.camera, t);
+  if (D.plate && !P.pov) {
+    const sc = chave(D.escala, t), [px, py] = chave(D.pos, t), [rz0, ry0] = chave(D.balanco, t);
+    obj.style.left = (px - OW / 2) + 'px'; obj.style.top = py + 'px';
+    obj.style.transform = `perspective(1600px) rotateZ(${rz0 + Math.sin(t * 1.3) * 1.2}deg) rotateY(${ry0}deg) scale(${sc})`;
+  }
+  const [cx, cy, cz, yaw, pitch] = D.camera ? chave(D.camera, t) : [0, 0, 0, 0, 0];
   cam.style.transform = `rotateX(${pitch}deg) rotateY(${yaw}deg) translate3d(${-cx}px, ${-cy}px, ${-cz}px)`;
   const [rz, ry] = chave(D.balanco, t);
   const sw = Math.sin(t * 1.3) * 1.2;
@@ -217,6 +231,12 @@ def montar(cfg):
     icones = hudc.get("icones", [["camera", "Fotos das etiquetas"], ["pino", "Mercados de Altamira"], ["check", "Cadastro grátis"]])
     ics = "".join(f'<div class="ic">{vitrine.ico(i, 46, "#fff", 2)}{html.escape(l)}</div>' for i, l in icones)
     dados = {"texturas": texs, "objeto": P, "camera": camera, "balanco": balanco, "foco": foco, "hud": hud, "dur": dur}
+    if cfg.get("cenario"):
+        meta = CENARIOS[cfg["cenario"]]; fx, fy = meta["fuga"]
+        dados.update(plate=True, camera=None,
+            escala=cfg.get("escala", [[0, 0.2], [3, 0.34], [7, 0.7], [10, 0.78], [dur - 1.6, 1.2], [dur, 1.6]]),
+            pos=cfg.get("pos", [[0, [fx, fy - 150]], [3, [fx * 0.6 + 216, fy - 260]], [7, [540, 320]], [10, [540, 300]], [dur - 1.6, [540, -420]], [dur, [540, -1300]]]),
+            balanco=cfg.get("balanco", [[0, [2, -10]], [5, [1, -4]], [8, [-3, 10]], [11, [-5, 14]], [dur, [-2, 6]]]))
     css = CSS.replace("FONTES/", "file://" + os.path.join(AQUI, "assets", "fontes") + "/") \
              .replace("AMB/", "file://" + os.path.join(AQUI, "assets", "ambiente") + "/") + vitrine.CSS.split("/* celular */")[1].split("/* cartões")[0] \
         .replace("FONTES/", "")
@@ -229,6 +249,14 @@ def montar(cfg):
 <div id="fim"><div class="pl">{md(fimc.get("cta", "localprice.com.br"))}</div><div class="lg"><img src="{url("logos/02-horizontal-colorida.png")}"></div></div>
 <div id="aviso">{md(cfg.get("aviso", ""))}</div>
 <script>window.CFG = {json.dumps(dados)};</script><script>{JS}</script></body></html>"""
+
+CENARIOS = {   # vídeos de fundo (estudio/assets/ambiente/cenarios/), 14,5 s, câmera andando para frente
+    "mercearia":        {"fuga": [540, 760], "secao": "mercearia (arroz, feijão, óleo, massas, enlatados)"},
+    "padaria":          {"fuga": [380, 640], "secao": "padaria (pães, bolos, biscoitos, lanches)"},
+    "hortifruti":       {"fuga": [620, 800], "secao": "hortifrúti (frutas, verduras, legumes)"},
+    "frios-laticinios": {"fuga": [500, 900], "secao": "frios e laticínios (leite, queijo, iogurte, manteiga, congelados)"},
+    "limpeza":          {"fuga": [540, 800], "secao": "limpeza (sabão, detergente, amaciante, água sanitária)"},
+}
 
 def _chave(arr, t):
     ease = lambda u: 0 if u <= 0 else 1 if u >= 1 else u * u * (3 - 2 * u)
@@ -257,21 +285,39 @@ def renderizar(cfg, out_dir, rapido=None):
     quadros = []
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--allow-file-access-from-files"])
+        plate = None
+        if cfg.get("cenario"):
+            arq = os.path.join(AQUI, "assets", "ambiente", "cenarios", cfg["cenario"] + ".mp4")
+            ini = cfg.get("cenario_inicio", 0)
+            plate = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(ini), "-i", arq, "-vf", f"fps={FPS},scale={W}:{H}",
+                                      "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+            ultimo = None; pos_plate = 0
         pf = b.new_page(viewport={"width": W, "height": H}, device_scale_factor=0.4)
         po = b.new_page(viewport={"width": W, "height": H})
         for pg, modo in ((pf, "fundo"), (po, "objeto")):
             pg.goto("file://" + pag + "?modo=" + modo); pg.wait_for_function("window.pronto === true")
         pf.wait_for_timeout(700); po.wait_for_timeout(300)
         for t in tempos:
-            pf.evaluate(f"setT({t})"); po.evaluate(f"setT({t})")
-            fundo = Image.open(io.BytesIO(pf.screenshot(type="jpeg", quality=90))).convert("RGB").resize((W, H), Image.BILINEAR)
-            r = 1.2 + 13 * _chave(foco, t)
+            po.evaluate(f"setT({t})")
+            if plate:
+                alvo = int(round(t * FPS))
+                while pos_plate <= alvo:
+                    buf = plate.stdout.read(W * H * 3)
+                    if len(buf) == W * H * 3: ultimo = buf
+                    pos_plate += 1
+                fundo = Image.frombytes("RGB", (W, H), ultimo)
+                r = 0.3 + 7 * _chave(foco, t)
+            else:
+                pf.evaluate(f"setT({t})")
+                fundo = Image.open(io.BytesIO(pf.screenshot(type="jpeg", quality=90))).convert("RGB").resize((W, H), Image.BILINEAR)
+                r = 1.2 + 13 * _chave(foco, t)
             fundo = fundo.filter(ImageFilter.GaussianBlur(r))
             obj = Image.open(io.BytesIO(po.screenshot(type="png", omit_background=True))).convert("RGBA")
             fundo.paste(obj, (0, 0), obj)
             if ff: ff.stdin.write(fundo.tobytes())
             else: quadros.append(fundo)
         b.close()
+    if plate: plate.kill()
     if ff: ff.stdin.close(); ff.wait()
     return (mudo, dur) if rapido is None else quadros
 

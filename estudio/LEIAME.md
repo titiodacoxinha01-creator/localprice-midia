@@ -97,9 +97,11 @@ Modelo: vídeo de referência enviado pelo Guilherme em 04/12/2026 (câmera pass
 - A informação do LocalPrice aparece dentro da cena, de forma natural:
   - `"objeto": {"tipo": "cartaz"}`: cartaz pendurado no teto (campos em `cartaz`: `selo`, `titulo` em 2 linhas curtas, `itens` = 2 fotos reais com `rotulo`, `preco`, `nota`, `foco`; `nota`, `cta`, `destacar_primeiro`).
   - `"objeto": {"tipo": "celular"}`: ponto de vista de quem faz as compras, com o celular na mão e o app aberto (`celular.tela` igual à tela do padrão Vitrine: `listas`, `itens`, `comparar`, `alerta`).
-- `camera`: `aproxima` (chega de frente no cartaz) ou `passeio` (vem andando pelo corredor de lado). `dur` (padrão 15), `foco_desfoque` (força do desfoque no tempo), `balanco` do cartaz.
+- **Cenários filmados (preferidos, desde 04/12/2026):** `"cenario": "<nome>"` usa um vídeo de fundo de `estudio/assets/ambiente/cenarios/` (14,5 s, câmera andando para frente, criados com IA pelo Guilherme): `mercearia`, `padaria`, `hortifruti`, `frios-laticinios`, `limpeza`. Escolha o cenário pela seção do produto (lista e ponto de fuga em `CENARIOS`, no cena.py). O cartaz nasce no fundo do corredor, chega perto com a câmera e passa por cima no fim; o celular entra na mão. `cenario_inicio` (s) começa o vídeo mais adiante; `escala` e `pos` ajustam o cartaz. Com cenário, o `aviso` diz "Ambiente criado com IA; preços reais." e o post vai marcado como IA (isAiGenerated, isAigc, isAiGeneratedContent). Novos cenários: coloque o vídeo (9:16, sem pessoas, sem preços) em 1080x1920 e 30 fps com `setpts`/`minterpolate` como os atuais e acrescente em `CENARIOS`.
+- Sem `cenario`, o fundo é o hortifrúti 3D montado com fotos reais (mais lento, ~13 min).
+- `camera` (só no hortifrúti 3D): `aproxima` (chega de frente no cartaz) ou `passeio` (vem andando pelo corredor de lado). `dur` (padrão 15), `foco_desfoque` (força do desfoque no tempo), `balanco` do cartaz.
 - `hud`: `titulo` (aparece digitando), `sub`, `icones` (3 pares [ícone, legenda]; ícones de vitrine.py: camera, pino, check, lista, sino, carrinho...).
-- `aviso`: sempre "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira." + datas dos preços.
+- `aviso`: "Ambiente criado com IA; preços reais." (cenário filmado) ou "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira." (3D), + datas dos preços.
 - Varie: alterne cartaz e celular, `aproxima` e `passeio`, e os produtos das fotos. O `video.py` antigo (fotos em tela cheia) só se o Guilherme pedir.
 
 ## Reel: cenas (motor antigo, video.py)

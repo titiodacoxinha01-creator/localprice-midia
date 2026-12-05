@@ -46,5 +46,7 @@
    ]
   ]
  },
- "aviso": "Ambiente ilustrativo montado com fotos reais dos mercados de Altamira. Preços da comunidade em 30/11/2026; podem variar."
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 30/11/2026; podem variar.",
+ "cenario": "padaria",
+ "cenario_inicio": 0
 }
