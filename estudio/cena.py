@@ -187,7 +187,7 @@ window.setT = function (t) {
   const sw = Math.sin(t * 1.3) * 1.2;
   placa.style.transform = `translate3d(${P.x}px, ${TETO}px, ${P.z}px) rotateZ(${rz + sw}deg) rotateY(${ry}deg)`;
   if (P.pov) {   // celular na mão de quem faz as compras: entra por baixo, balança de leve com o passo
-    const ent = ease(Math.min(1, Math.max(0, (t - 1.2) / 1.4))), saida = ease(Math.min(1, Math.max(0, (t - (D.dur - 3.6)) / 0.8)));
+    const ent = ease(Math.min(1, Math.max(0, (t - 0.4) / 1.1))), saida = ease(Math.min(1, Math.max(0, (t - (D.dur - 3.6)) / 0.8)));
     const y = (1 - ent) * 1900 + saida * 1900 + Math.sin(t * 4.2) * 10, r = -5 + Math.sin(t * 2.1) * 1.6 + (1 - ent) * 10;
     obj.style.transform = `translateY(${y}px) rotate(${r}deg)`;
   }
@@ -218,10 +218,10 @@ def montar(cfg):
     dur = cfg.get("dur", 15.0); z = P["z"]
     cy = P["y"] + 600 if ob["tipo"] == "cartaz" else P["y"] + 640   # altura do centro do objeto
     cams = {   # movimentos de câmera: [t, [x, y, z, yaw, pitch]]
-        "aproxima": [[0, [-220, cy - 260, z + 2700, 5, 4]], [3.0, [-90, cy - 160, z + 1900, 2, 2]], [7.0, [P["x"] - 20, cy - 10, z + 330, 0, 0]],
-                     [10.5, [P["x"] + 20, cy + 10, z + 300, -1, -1]], [dur, [P["x"] + 240, cy - 200, z + 2100, -5, 3]]],
-        "passeio":  [[0, [-560, cy - 240, z + 3000, 12, 3]], [4.0, [-260, cy - 150, z + 1900, 6, 2]], [8.0, [P["x"] - 30, cy, z + 360, 1, 0]],
-                     [11.0, [P["x"] + 30, cy + 10, z + 320, -2, -1]], [dur, [P["x"] + 520, cy - 180, z + 2200, -12, 3]]],
+        "aproxima": [[0, [-160, cy - 160, z + 1500, 3, 2]], [3.2, [P["x"] - 20, cy - 10, z + 330, 0, 0]],
+                     [dur - 3.4, [P["x"] + 20, cy + 10, z + 300, -1, -1]], [dur, [P["x"] + 240, cy - 200, z + 1700, -5, 3]]],
+        "passeio":  [[0, [-420, cy - 160, z + 1700, 9, 2]], [3.4, [P["x"] - 30, cy, z + 360, 1, 0]],
+                     [dur - 3.4, [P["x"] + 30, cy + 10, z + 320, -2, -1]], [dur, [P["x"] + 520, cy - 180, z + 1800, -12, 3]]],
     }
     camera = cams[cfg.get("camera", "aproxima")]
     balanco = cfg.get("balanco", [[0, [2, -14]], [5, [1, -6]], [8, [-4, 12]], [11, [-7, 18]], [dur, [-2, 6]]])
@@ -234,8 +234,8 @@ def montar(cfg):
     if cfg.get("cenario"):
         meta = CENARIOS[cfg["cenario"]]; fx, fy = meta["fuga"]
         dados.update(plate=True, camera=None,
-            escala=cfg.get("escala", [[0, 0.2], [3, 0.34], [7, 0.7], [10, 0.78], [dur - 1.6, 1.2], [dur, 1.6]]),
-            pos=cfg.get("pos", [[0, [fx, fy - 150]], [3, [fx * 0.6 + 216, fy - 260]], [7, [540, 320]], [10, [540, 300]], [dur - 1.6, [540, -420]], [dur, [540, -1300]]]),
+            escala=cfg.get("escala", [[0, 0.5], [1.4, 0.66], [3.2, 0.88], [dur - 3.4, 0.94], [dur - 1.6, 1.25], [dur, 1.6]]),
+            pos=cfg.get("pos", [[0, [fx, max(140, fy - 420)]], [1.4, [fx * 0.4 + 324, 190]], [3.2, [540, 190]], [dur - 3.4, [540, 170]], [dur - 1.6, [540, -480]], [dur, [540, -1300]]]),
             balanco=cfg.get("balanco", [[0, [2, -10]], [5, [1, -4]], [8, [-3, 10]], [11, [-5, 14]], [dur, [-2, 6]]]))
     css = CSS.replace("FONTES/", "file://" + os.path.join(AQUI, "assets", "fontes") + "/") \
              .replace("AMB/", "file://" + os.path.join(AQUI, "assets", "ambiente") + "/") + vitrine.CSS.split("/* celular */")[1].split("/* cartões")[0] \
