@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-17-short-precos-novos-cena",
+ "dur": 14,
+ "objeto": {"tipo": "cartaz"},
+ "cartaz": {
+  "selo": "Preços novos no app",
+  "titulo": "Quem fotografou\n**foi um vizinho**",
+  "itens": [
+   {"foto": "2026-12-04-97f7f0f4.jpg", "foco": "50% 35%", "rotulo": "Ave Fiesta Seara · Mix", "preco": "R$ 29,98/kg", "nota": "04/12"},
+   {"foto": "2026-12-04-4a2ede3b.jpg", "foco": "50% 80%", "rotulo": "Ketchup Bonare 1,05 kg · Mix", "preco": "R$ 11,55", "nota": "04/12"}
+  ],
+  "destacar_primeiro": false,
+  "nota": "Preços da comunidade em 04/12/2026; podem variar.",
+  "cta": "Registre no app"
+ },
+ "hud": {
+  "titulo": "Preços novos no app",
+  "sub": "Foto da etiqueta, o app lê, todo mundo vê.",
+  "icones": [["camera", "Foto da etiqueta"], ["pino", "Mix Mateus, 04/12"], ["pessoas", "Feito pela comunidade"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 04/12/2026; podem variar.",
+ "cenario": "mercearia",
+ "cenario_inicio": 0
+}

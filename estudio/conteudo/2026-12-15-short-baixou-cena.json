@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-15-short-baixou-cena",
+ "dur": 14,
+ "objeto": {"tipo": "celular"},
+ "celular": {
+  "tela": {"tipo": "alerta", "alertas": [
+   {"titulo": "Limão Taiti baixou", "texto": "R$ 7,89/kg no Primavera II (08/12). Era R$ 11,19 (18/11)"},
+   {"titulo": "Trigolino 345 g baixou", "texto": "R$ 2,79 no Mix Mateus, oferta (03/12). Era R$ 3,65 (01/10)"}]}
+ },
+ "hud": {
+  "titulo": "Baixou no mercado!",
+  "sub": "Limão R$ 3,30 a menos no quilo. Cream cracker por R$ 2,79.",
+  "icones": [["sino", "Alerta de preço"], ["pino", "Primavera II e Mix"], ["camera", "Fotos das etiquetas"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade de 01/10 a 08/12/2026; oferta pode ter acabado; podem variar.",
+ "foco_desfoque": [[0, 0.15], [3, 0.55], [10, 0.7], [14, 0.3]],
+ "cenario": "padaria",
+ "cenario_inicio": 0
+}

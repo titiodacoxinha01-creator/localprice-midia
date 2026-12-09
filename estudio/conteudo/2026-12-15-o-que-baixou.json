@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-15-o-que-baixou",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "lista",
+   "titulo": "Baixou!\nDois preços que\n**caíram no mercado.**",
+   "sub": "Limão e biscoito, com foto da etiqueta.",
+   "fundo": "2026-12-08-e1f8ced5.jpg",
+   "tela": {"tipo": "alerta", "alertas": [
+    {"titulo": "Limão Taiti baixou", "texto": "R$ 7,89/kg no Primavera II (08/12). Era R$ 11,19 (18/11)"},
+    {"titulo": "Trigolino 345 g baixou", "texto": "R$ 2,79 no Mix Mateus, oferta (03/12). Era R$ 3,65 (01/10)"}]},
+   "cartoes": [
+    {"foto": "2026-12-08-e1f8ced5.jpg", "foco": "50% 72%", "seta": "baixo", "rotulo": "Limão Taiti · Primavera II", "preco": "R$ 7,89/kg", "nota": "08/12; era R$ 11,19 em 18/11"},
+    {"foto": "2026-12-03-83a83488.jpg", "foco": "50% 45%", "seta": "baixo", "rotulo": "Trigolino 345 g · Mix", "preco": "R$ 2,79", "nota": "oferta 03/12; era R$ 3,65"}
+   ],
+   "fonte": "Preços informados pela comunidade: limão no Primavera II (18/11 e 08/12), biscoito no Mix Mateus (01/10 e 03/12, oferta). Podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Limão Taiti:\n**R$ 3,30 a menos**\nno quilo.",
+   "sub": "Mesmo mercado, três semanas depois.",
+   "cartoes": [
+    {"foto": "2026-11-18-26300258.jpg", "foco": "50% 70%", "rotulo": "Primavera II · 18/11", "preco": "R$ 11,19/kg", "nota": "antes"},
+    {"foto": "2026-12-08-e1f8ced5.jpg", "foco": "50% 72%", "seta": "baixo", "rotulo": "Primavera II · 08/12", "preco": "R$ 7,89/kg", "nota": "agora"}
+   ],
+   "fonte": "Preços informados pela comunidade em 18/11 e 08/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Cream cracker\npor **R$ 2,79.**",
+   "sub": "Trigolino 345 g em oferta no Mix Mateus.",
+   "tela": {"tipo": "comparar", "produto": "Biscoito Trigolino 345 g", "mercados": [
+     {"nome": "Mix Mateus", "nota": "oferta · 03/12", "preco": "R$ 2,79"},
+     {"nome": "Mix Mateus", "nota": "varejo · 01/10", "preco": "R$ 3,65"}]},
+   "cartoes": [
+    {"foto": "2026-12-03-83a83488.jpg", "foco": "50% 45%", "seta": "baixo", "rotulo": "Trigolino 345 g · oferta", "preco": "R$ 2,79", "nota": "Mix Mateus, 03/12; era R$ 3,65 em 01/10"}
+   ],
+   "fonte": "Oferta pode ter acabado. Preços informados pela comunidade em 01/10 e 03/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "E a couve\n**segurou o preço.**",
+   "sub": "R$ 3,39 o maço em outubro e em dezembro.",
+   "cartoes": [
+    {"foto": "2026-10-02-6fcba6dc.jpg", "foco": "50% 70%", "rotulo": "Couve · Primavera II", "preco": "R$ 3,39", "nota": "maço, 02/10"},
+    {"foto": "2026-12-05-5bf0cc66.jpg", "foco": "50% 70%", "rotulo": "Couve · Primavera II", "preco": "R$ 3,39", "nota": "maço, 05/12"}
+   ],
+   "fonte": "Preços informados pela comunidade em 02/10 e 05/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Salva pra próxima\nida ao mercado.",
+   "sub": "Viu um preço que baixou? Registra no app.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

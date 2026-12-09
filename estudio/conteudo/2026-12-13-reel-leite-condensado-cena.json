@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-13-reel-leite-condensado-cena",
+ "dur": 14,
+ "camera": "passeio",
+ "objeto": {"tipo": "celular"},
+ "celular": {
+  "tela": {"tipo": "comparar", "produto": "Leite condensado 395 g", "mercados": [
+   {"nome": "Triângulo Mineiro 395 g", "nota": "Mix Mateus · 10/11", "preco": "R$ 5,89"},
+   {"nome": "Piracanjuba 395 g", "nota": "Mix Mateus · 11/09", "preco": "R$ 7,15"}]}
+ },
+ "hud": {
+  "titulo": "Leite condensado pro doce de Natal",
+  "sub": "Mesma caixinha de 395 g: R$ 1,26 de diferença entre as marcas.",
+  "icones": [["camera", "Fotos das etiquetas"], ["pino", "Mix Mateus"], ["check", "Mesmo tamanho"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Marcas diferentes. Preços da comunidade em 11/09 e 10/11/2026; podem variar.",
+ "foco_desfoque": [[0, 0.15], [3, 0.55], [10, 0.7], [14, 0.3]],
+ "cenario": "frios-laticinios",
+ "cenario_inicio": 0
+}

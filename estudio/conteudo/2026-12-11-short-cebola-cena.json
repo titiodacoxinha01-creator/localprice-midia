@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-11-short-cebola-cena",
+ "dur": 14,
+ "objeto": {"tipo": "cartaz"},
+ "cartaz": {
+  "selo": "Cebola roxa, o quilo",
+  "titulo": "R$ 5 de diferença\n**no quilo**",
+  "itens": [
+   {"foto": "2026-11-21-b2772e34.jpg", "foco": "50% 85%", "rotulo": "Nossa Horta", "preco": "R$ 9,99/kg", "nota": "21/11"},
+   {"foto": "recortes/2026-12-05-7e1c7c87-placa.jpg", "foco": "50% 30%", "rotulo": "Primavera II", "preco": "R$ 14,99/kg", "nota": "05/12"}
+  ],
+  "nota": "Datas diferentes. Preços da comunidade; podem variar.",
+  "cta": "Compare no app"
+ },
+ "hud": {
+  "titulo": "Cebola roxa: olha o quilo",
+  "sub": "R$ 9,99 num mercado, R$ 14,99 no outro.",
+  "icones": [["camera", "Fotos das etiquetas"], ["pino", "Nossa Horta e Primavera II"], ["check", "Compare antes"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 21/11 e 05/12/2026; podem variar.",
+ "cenario": "hortifruti",
+ "cenario_inicio": 0
+}

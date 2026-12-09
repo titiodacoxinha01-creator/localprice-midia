@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-11-cebola-quilo",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "comparar",
+   "titulo": "Cebola roxa:\nR$ 5 de diferença\nno quilo.",
+   "sub": "Mesma cebola roxa,\n**olha a etiqueta.**",
+   "cta": "Compare no app",
+   "etiquetas": [
+    {
+     "foto": "2026-11-21-b2772e34.jpg",
+     "foco": "50% 88%",
+     "mercado": "Nossa Horta",
+     "preco": "R$ 9,99/kg",
+     "nota": "21/11",
+     "y": 60
+    },
+    {
+     "foto": "recortes/2026-12-05-7e1c7c87-placa.jpg",
+     "foco": "50% 30%",
+     "mercado": "Primavera II",
+     "preco": "R$ 14,99/kg",
+     "nota": "05/12"
+    }
+   ],
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Cebola roxa (kg)",
+    "mercados": [
+     {
+      "nome": "Nossa Horta",
+      "nota": "21/11",
+      "preco": "R$ 9,99"
+     },
+     {
+      "nome": "Primavera II",
+      "nota": "05/12",
+      "preco": "R$ 14,99"
+     }
+    ]
+   },
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 21/11 e 05/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "E a cebola\ncomum?",
+   "sub": "Também muda de mercado pra mercado.",
+   "cartoes": [
+    {
+     "foto": "2026-11-16-4b2f958f.jpg",
+     "foco": "50% 75%",
+     "rotulo": "Cebola (kg) · Milênio",
+     "preco": "R$ 8,50/kg",
+     "nota": "16/11"
+    },
+    {
+     "foto": "2026-12-05-40238ace.jpg",
+     "foco": "50% 45%",
+     "rotulo": "Cebola C3 (kg) · Primavera II",
+     "preco": "R$ 11,99/kg",
+     "nota": "05/12"
+    }
+   ],
+   "fonte": "Classificações e datas diferentes. Preços informados pela comunidade em 16/11 e 05/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "No vinagrete,\na cebola pesa\n**no bolso.**",
+   "sub": "1 kg de roxa: até R$ 5 de diferença.",
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Cebola, preço do quilo",
+    "mercados": [
+     {
+      "nome": "Cebola · Milênio",
+      "nota": "16/11",
+      "preco": "R$ 8,50"
+     },
+     {
+      "nome": "Roxa · Nossa Horta",
+      "nota": "21/11",
+      "preco": "R$ 9,99"
+     },
+     {
+      "nome": "C3 · Primavera II",
+      "nota": "05/12",
+      "preco": "R$ 11,99"
+     },
+     {
+      "nome": "Roxa · Primavera II",
+      "nota": "05/12",
+      "preco": "R$ 14,99"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-11-21-b2772e34.jpg",
+     "foco": "50% 40%",
+     "rotulo": "Cebola roxa · Nossa Horta",
+     "preco": "R$ 9,99/kg",
+     "nota": "21/11"
+    }
+   ],
+   "fonte": "Tipos e datas diferentes. Preços informados pela comunidade de 16/11 a 05/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Manda pra quem\nfaz o vinagrete.",
+   "sub": "Viu a cebola hoje? Registra o preço no app.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

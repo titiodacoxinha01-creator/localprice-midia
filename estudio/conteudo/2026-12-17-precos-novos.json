@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-17-precos-novos",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "selos",
+   "titulo": "Preço novo,\n**foto de vizinho.**",
+   "sub": "Foto da etiqueta, o app lê, todo mundo vê.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Preços novos no app",
+    "itens": [
+     {
+      "nome": "Ave Fiesta Seara (kg)",
+      "nota": "R$ 29,98 · Mix Mateus · 04/12"
+     },
+     {
+      "nome": "Ketchup Bonare 1,05 kg",
+      "nota": "R$ 11,55 · Mix Mateus · 04/12"
+     },
+     {
+      "nome": "Manga Tommy (kg)",
+      "nota": "R$ 9,80 · Mix Mateus · 04/12"
+     },
+     {
+      "nome": "Batata doce roxa (kg)",
+      "nota": "R$ 6,99 · Mix Mateus · 04/12"
+     },
+     {
+      "nome": "Alface crespa (un)",
+      "nota": "R$ 3,99 · Mix Mateus · 04/12"
+     }
+    ]
+   },
+   "selos": [
+    {
+     "texto": "Foto da\netiqueta",
+     "icone": "camera"
+    },
+    {
+     "texto": "Preço\nna hora",
+     "icone": "check"
+    }
+   ],
+   "cartoes": [
+    {
+     "foto": "2026-12-04-97f7f0f4.jpg",
+     "foco": "50% 35%",
+     "rotulo": "Ave Fiesta Seara · Mix",
+     "preco": "R$ 29,98/kg",
+     "nota": "04/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 04/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Pra ceia:\njá tem preço\nno app.",
+   "sub": "Fotografados no Mix Mateus em 04/12.",
+   "cartoes": [
+    {
+     "foto": "2026-12-04-97f7f0f4.jpg",
+     "foco": "50% 35%",
+     "rotulo": "Ave Fiesta Mediterrâneo Seara",
+     "preco": "R$ 29,98/kg",
+     "nota": "Mix Mateus, 04/12"
+    },
+    {
+     "foto": "2026-12-04-4a2ede3b.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Ketchup Bonare 1,05 kg",
+     "preco": "R$ 11,55",
+     "nota": "Mix Mateus, 04/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 04/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "E da feira do\nmercado, **também.**",
+   "sub": "Manga, batata doce e alface com preço.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Hortifrúti",
+    "itens": [
+     {
+      "nome": "Manga Tommy (kg)",
+      "nota": "R$ 9,80 · Mix · 04/12"
+     },
+     {
+      "nome": "Batata doce roxa (kg)",
+      "nota": "R$ 6,99 · Mix · 04/12"
+     },
+     {
+      "nome": "Alface crespa (un)",
+      "nota": "R$ 3,99 · Mix · 04/12"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-04-2c40b97f.jpg",
+     "foco": "50% 55%",
+     "rotulo": "Manga Tommy · Mix",
+     "preco": "R$ 9,80/kg",
+     "nota": "04/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 04/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Fotografa uma\netiqueta e ajuda\nAltamira.",
+   "sub": "Cadastro grátis. Leva menos de um minuto.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}
