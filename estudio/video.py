@@ -302,8 +302,8 @@ def reel(cfg):
     out = os.path.join(pasta, f"{cfg['id']}.mp4"); tmp = f"{trab}/tmp.mp4"
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{trab}/montado.mp4", "-i", f"{trab}/audio.wav", "-loop", "1", "-i", f"{trab}/selo.png", "-filter_complex",
          f"[0:v][2:v]overlay=x=944:y=72:shortest=1:enable='lt(t,{fim_em:.2f})'[w];[w]ass={trab}/textos.ass:fontsdir={FONTES}[v]",
-         "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-shortest", tmp])
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
+         "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", str(FPS), "-c:a", "aac", "-ac", "2", "-b:a", "192k", "-shortest", tmp])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-ac", "2", "-b:a", "192k",
          "-movflags", "+faststart", out])
     quadros(out, [st[i] + min(d[i] - 0.2, max(0.6, d[i] * 0.7)) for i in range(len(d))], os.path.join(pasta, "quadros.png"))
     shutil.rmtree(trab)
@@ -337,7 +337,7 @@ def short_de_paginas(paginas, out, per=3.2, primeira=3.6, tr=0.35):
         wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes((m * 32767).astype(np.int16).tobytes())
     run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-i", f"{trab}/bed.wav", "-filter_complex", chain, "-map", f"[{last}]",
          "-map", f"{len(paginas)}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", "30",
-         "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out])
+         "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "aac", "-ac", "2", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out])
     shutil.rmtree(trab); print(f"Short: {out} ({total:.1f} s)")
 
 if __name__ == "__main__":

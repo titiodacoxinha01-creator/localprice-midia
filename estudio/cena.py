@@ -328,7 +328,7 @@ def main():
     t0 = cfg.get("hud", {}).get("t0", 1.6)
     audio = os.path.join(out, "audio.wav")
     video.mixar(dur, None, [], pops=[t0 + 2.6], whooshes=[0.2, dur - 3.4], dings=[dur - 3.2], out=audio)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mudo, "-i", audio, "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mudo, "-i", audio, "-c:v", "copy", "-c:a", "aac", "-ac", "2", "-ar", "44100", "-b:a", "160k",
                     "-shortest", "-movflags", "+faststart", final], check=True)
     video.quadros(final, [0.5, 3, 6, 8.5, 11, dur - 1], os.path.join(out, "quadros.png"))
     print("Reel em cena:", final)
