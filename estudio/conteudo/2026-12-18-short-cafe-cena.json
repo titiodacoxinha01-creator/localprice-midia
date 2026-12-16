@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-18-short-cafe-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "celular"
+ },
+ "celular": {
+  "tela": {
+   "tipo": "comparar",
+   "produto": "Café Santa Clara Clássico 250 g",
+   "mercados": [
+    {
+     "nome": "Primavera II",
+     "nota": "12/12",
+     "preco": "R$ 12,99"
+    },
+    {
+     "nome": "Anchieta",
+     "nota": "23/11",
+     "preco": "R$ 16,99"
+    }
+   ]
+  }
+ },
+ "hud": {
+  "titulo": "Mesmo café, R$ 4 a mais",
+  "sub": "Santa Clara Clássico 250 g: R$ 12,99 num mercado, R$ 16,99 no outro.",
+  "icones": [
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ],
+   [
+    "pino",
+    "Primavera II e Anchieta"
+   ],
+   [
+    "check",
+    "Mesmo pacote"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 23/11 e 12/12/2026; podem variar.",
+ "foco_desfoque": [
+  [
+   0,
+   0.15
+  ],
+  [
+   3,
+   0.55
+  ],
+  [
+   10,
+   0.7
+  ],
+  [
+   14,
+   0.3
+  ]
+ ],
+ "cenario": "mercearia",
+ "cenario_inicio": 0
+}

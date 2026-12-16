@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-22-lista-com-preco",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "verde",
+   "titulo": "Faz a lista\n**já sabendo**\n**o preço.**",
+   "sub": "Arroz, café e leite: R$ 40,97.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Compras da semana",
+    "itens": [
+     {
+      "nome": "Arroz Aliança 5 kg",
+      "nota": "R$ 22,99 · Nossa Horta · 10/12"
+     },
+     {
+      "nome": "Café Melitta 250 g",
+      "nota": "R$ 11,49 · Mix · 03/12"
+     },
+     {
+      "nome": "Leite Italac 1 L",
+      "nota": "R$ 6,49 · Mix · 10/12"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-10-eba876b8.jpg",
+     "foco": "50% 68%",
+     "rotulo": "Arroz parboilizado Aliança 5 kg",
+     "preco": "R$ 22,99",
+     "nota": "Nossa Horta, 10/12"
+    }
+   ],
+   "fonte": "Soma de 1 unidade de cada, em dois mercados. Preços informados pela comunidade em 03/12 e 10/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Café e leite:\n**preço na etiqueta,**\n**preço no app.**",
+   "sub": "Um vizinho fotografa, todo mundo vê.",
+   "cartoes": [
+    {
+     "foto": "2026-12-03-37c0b52c.jpg",
+     "foco": "50% 100%",
+     "rotulo": "Café Melitta 250 g · Mix",
+     "preco": "R$ 11,49",
+     "nota": "Tradicional ou Extra Forte, 03/12"
+    },
+    {
+     "foto": "2026-12-10-9b67331d.jpg",
+     "foco": "50% 85%",
+     "rotulo": "Leite integral Italac 1 L · Mix",
+     "preco": "R$ 6,49",
+     "nota": "10/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 03/12 e 10/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "E o arroz\n**segurou o preço.**",
+   "sub": "Aliança parboilizado 5 kg, no Nossa Horta.",
+   "cartoes": [
+    {
+     "foto": "2026-09-08-a221ff94.jpg",
+     "foco": "50% 62%",
+     "rotulo": "Nossa Horta · 08/09",
+     "preco": "R$ 22,99",
+     "nota": "em setembro"
+    },
+    {
+     "foto": "2026-12-10-eba876b8.jpg",
+     "foco": "50% 68%",
+     "rotulo": "Nossa Horta · 10/12",
+     "preco": "R$ 22,99",
+     "nota": "em dezembro"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 08/09 e 10/12/2026; podem variar."
+  },
+  {
+   "tipo": "selos",
+   "titulo": "Monta a lista\n**no celular.**",
+   "sub": "E olha o preço antes de sair de casa.",
+   "tela": {
+    "tipo": "listas",
+    "listas": [
+     {
+      "nome": "Compras da semana",
+      "itens": 3,
+      "quando": "hoje"
+     }
+    ]
+   },
+   "selos": [
+    {
+     "texto": "Lista de\ncompras",
+     "icone": "lista"
+    },
+    {
+     "texto": "Onde\ncomprar",
+     "icone": "pino"
+    }
+   ],
+   "cartoes": [
+    {
+     "foto": "2026-12-10-9b67331d.jpg",
+     "foco": "50% 85%",
+     "rotulo": "Leite Italac 1 L · Mix",
+     "preco": "R$ 6,49",
+     "nota": "10/12"
+    }
+   ],
+   "fonte": "Preço informado pela comunidade em 10/12/2026; pode variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Salva pra próxima\nlista de compras.",
+   "sub": "Cadastro grátis, feito em Altamira.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

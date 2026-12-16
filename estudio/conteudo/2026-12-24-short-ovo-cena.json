@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-24-short-ovo-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "cartaz"
+ },
+ "cartaz": {
+  "selo": "Ovos Iana, cartela de 20",
+  "titulo": "Mesma cartela,\n**R$ 2 de diferença**",
+  "itens": [
+   {
+    "foto": "2026-12-04-1da7b437.jpg",
+    "foco": "50% 68%",
+    "rotulo": "Campeiro Matriz",
+    "preco": "R$ 8,99",
+    "nota": "04/12"
+   },
+   {
+    "foto": "2026-12-04-03b93f99.jpg",
+    "foco": "50% 18%",
+    "rotulo": "Mix Mateus",
+    "preco": "R$ 10,99",
+    "nota": "04/12"
+   }
+  ],
+  "nota": "Preços da comunidade; podem variar.",
+  "cta": "Compare no app"
+ },
+ "hud": {
+  "titulo": "O Natal passa. O ovo fica.",
+  "sub": "R$ 0,45 ou R$ 0,55 cada ovo, no mesmo dia.",
+  "icones": [
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ],
+   [
+    "pino",
+    "Campeiro e Mix"
+   ],
+   [
+    "check",
+    "Mesma cartela"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Etiquetas promocionais. Preços da comunidade em 04/12/2026; podem variar.",
+ "cenario": "padaria",
+ "cenario_inicio": 0
+}

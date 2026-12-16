@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-24-ovo-cartela",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "lista",
+   "titulo": "O Natal passa.\n**O ovo fica.**",
+   "sub": "Mesma cartela de 20: R$ 2 de diferença.",
+   "fundo": "2026-12-04-1da7b437.jpg",
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Ovos Iana, cartela de 20",
+    "mercados": [
+     {
+      "nome": "Campeiro Matriz",
+      "nota": "04/12",
+      "preco": "R$ 8,99"
+     },
+     {
+      "nome": "Mix Mateus",
+      "nota": "04/12",
+      "preco": "R$ 10,99"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-04-1da7b437.jpg",
+     "foco": "50% 68%",
+     "rotulo": "Iana 20 un · Campeiro Matriz",
+     "preco": "R$ 8,99",
+     "nota": "04/12"
+    },
+    {
+     "foto": "2026-12-04-03b93f99.jpg",
+     "foco": "50% 22%",
+     "rotulo": "Iana 20 un · Mix",
+     "preco": "R$ 10,99",
+     "nota": "04/12"
+    }
+   ],
+   "fonte": "Etiquetas promocionais; podem ter acabado. Preços informados pela comunidade em 04/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Por ovo:\n**R$ 0,45** ou R$ 0,55.",
+   "sub": "Mesma marca, mesma cartela de 20, mesmo dia.",
+   "cartoes": [
+    {
+     "foto": "2026-12-04-1da7b437.jpg",
+     "foco": "50% 68%",
+     "rotulo": "Campeiro Matriz · 04/12",
+     "preco": "R$ 8,99",
+     "nota": "R$ 0,45 cada ovo"
+    },
+    {
+     "foto": "2026-12-04-03b93f99.jpg",
+     "foco": "50% 18%",
+     "rotulo": "Mix Mateus · 04/12",
+     "preco": "R$ 10,99",
+     "nota": "R$ 0,55 cada ovo"
+    }
+   ],
+   "fonte": "Valor por ovo arredondado. Preços informados pela comunidade em 04/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "E a cartela de 30?\n**Faz a conta.**",
+   "sub": "R$ 15,99 no Mix: R$ 0,53 cada ovo.",
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Ovos Iana, preço por ovo",
+    "mercados": [
+     {
+      "nome": "20 un · Campeiro",
+      "nota": "R$ 8,99 · 04/12",
+      "preco": "R$ 0,45"
+     },
+     {
+      "nome": "30 un · Mix",
+      "nota": "R$ 15,99 · 04/12",
+      "preco": "R$ 0,53"
+     },
+     {
+      "nome": "20 un · Mix",
+      "nota": "R$ 10,99 · 04/12",
+      "preco": "R$ 0,55"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-04-a7e746df.jpg",
+     "foco": "50% 68%",
+     "rotulo": "Iana 30 un · Mix Mateus",
+     "preco": "R$ 15,99",
+     "nota": "04/12"
+    }
+   ],
+   "fonte": "Valor por ovo arredondado. Preços informados pela comunidade em 04/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Feliz Natal,\nAltamira!",
+   "sub": "Manda pra quem faz as compras aí em casa.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

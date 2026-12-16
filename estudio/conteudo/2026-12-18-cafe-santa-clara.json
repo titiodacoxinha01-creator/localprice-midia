@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-18-cafe-santa-clara",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "comparar",
+   "titulo": "Mesmo café,\nR$ 4 a mais\nno pacote.",
+   "sub": "Santa Clara Clássico 250 g:\n**olha a etiqueta.**",
+   "cta": "Compare no app",
+   "etiquetas": [
+    {
+     "foto": "2026-12-12-544d2714.jpg",
+     "foco": "50% 12%",
+     "mercado": "Primavera II",
+     "preco": "R$ 12,99",
+     "nota": "12/12",
+     "y": 560
+    },
+    {
+     "foto": "2026-11-23-2cd49d8b.jpg",
+     "foco": "50% 100%",
+     "mercado": "Anchieta",
+     "preco": "R$ 16,99",
+     "nota": "23/11",
+     "y": 40
+    }
+   ],
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Café Santa Clara Clássico 250 g",
+    "mercados": [
+     {
+      "nome": "Primavera II",
+      "nota": "12/12",
+      "preco": "R$ 12,99"
+     },
+     {
+      "nome": "Anchieta",
+      "nota": "23/11",
+      "preco": "R$ 16,99"
+     }
+    ]
+   },
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 23/11 e 12/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Outros cafés\nde 250 g\n**no app.**",
+   "sub": "Marcas diferentes, mesmo tamanho.",
+   "cartoes": [
+    {
+     "foto": "2026-12-03-37c0b52c.jpg",
+     "foco": "50% 100%",
+     "rotulo": "Melitta · Mix Mateus",
+     "preco": "R$ 11,49",
+     "nota": "Tradicional ou Extra Forte, 03/12"
+    },
+    {
+     "foto": "2026-11-09-da67499c.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Santa Clara Extraforte · Primavera II",
+     "preco": "R$ 11,99",
+     "nota": "09/11"
+    }
+   ],
+   "fonte": "Marcas e datas diferentes. Preços informados pela comunidade em 09/11 e 03/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "4 pacotes no mês?\n**R$ 16 a mais.**",
+   "sub": "R$ 4 de diferença em cada pacote de 250 g.",
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Café 250 g",
+    "mercados": [
+     {
+      "nome": "Melitta · Mix",
+      "nota": "03/12",
+      "preco": "R$ 11,49"
+     },
+     {
+      "nome": "S. Clara Extraforte",
+      "nota": "Primavera II · 09/11",
+      "preco": "R$ 11,99"
+     },
+     {
+      "nome": "S. Clara Clássico",
+      "nota": "Primavera II · 12/12",
+      "preco": "R$ 12,99"
+     },
+     {
+      "nome": "S. Clara Clássico",
+      "nota": "Anchieta · 23/11",
+      "preco": "R$ 16,99"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-12-544d2714.jpg",
+     "foco": "50% 12%",
+     "rotulo": "Santa Clara Clássico 250 g",
+     "preco": "R$ 12,99",
+     "nota": "Primavera II, 12/12"
+    }
+   ],
+   "fonte": "Marcas e datas diferentes. Preços informados pela comunidade de 09/11 a 12/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Manda pra quem\nnão vive sem café.",
+   "sub": "Viu o café hoje? Registra o preço no app.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

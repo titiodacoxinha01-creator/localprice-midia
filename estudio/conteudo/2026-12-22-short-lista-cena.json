@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-22-short-lista-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "celular"
+ },
+ "celular": {
+  "tela": {
+   "tipo": "itens",
+   "lista": "Compras da semana",
+   "itens": [
+    {
+     "nome": "Arroz Aliança 5 kg",
+     "nota": "R$ 22,99 · Nossa Horta · 10/12"
+    },
+    {
+     "nome": "Café Melitta 250 g",
+     "nota": "R$ 11,49 · Mix · 03/12"
+    },
+    {
+     "nome": "Leite Italac 1 L",
+     "nota": "R$ 6,49 · Mix · 10/12"
+    }
+   ]
+  }
+ },
+ "hud": {
+  "titulo": "Faz a lista já sabendo o preço",
+  "sub": "Arroz 5 kg, café e leite: R$ 40,97.",
+  "icones": [
+   [
+    "lista",
+    "Lista no app"
+   ],
+   [
+    "pino",
+    "Nossa Horta e Mix"
+   ],
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. 1 unidade de cada. Preços da comunidade em 03/12 e 10/12/2026; podem variar.",
+ "foco_desfoque": [
+  [
+   0,
+   0.15
+  ],
+  [
+   3,
+   0.55
+  ],
+  [
+   10,
+   0.7
+  ],
+  [
+   14,
+   0.3
+  ]
+ ],
+ "cenario": "frios-laticinios",
+ "cenario_inicio": 0
+}

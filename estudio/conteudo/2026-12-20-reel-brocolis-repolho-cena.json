@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-20-reel-brocolis-repolho-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "cartaz"
+ },
+ "cartaz": {
+  "selo": "Salada da ceia, o quilo",
+  "titulo": "1 kg de brócolis =\n**5 kg de repolho**",
+  "itens": [
+   {
+    "foto": "2026-12-15-6b168242.jpg",
+    "foco": "50% 18%",
+    "rotulo": "Repolho verde",
+    "preco": "R$ 5,99/kg",
+    "nota": "Terça Verde, 15/12"
+   },
+   {
+    "foto": "2026-12-15-d9882c77.jpg",
+    "foco": "50% 65%",
+    "rotulo": "Brócolis ninja",
+    "preco": "R$ 30,99/kg",
+    "nota": "15/12"
+   }
+  ],
+  "nota": "Primavera II, 15/12. Preços da comunidade; podem variar.",
+  "cta": "Veja no app"
+ },
+ "hud": {
+  "titulo": "Salada da ceia: olha o quilo",
+  "sub": "Repolho a R$ 5,99 e brócolis a R$ 30,99, no mesmo mercado.",
+  "icones": [
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ],
+   [
+    "pino",
+    "Primavera II, 15/12"
+   ],
+   [
+    "check",
+    "Compare pelo quilo"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Repolho em promoção (Terça Verde). Preços da comunidade em 15/12/2026; podem variar.",
+ "cenario": "hortifruti",
+ "cenario_inicio": 0
+}
