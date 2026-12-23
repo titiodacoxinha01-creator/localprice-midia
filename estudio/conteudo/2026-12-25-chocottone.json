@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-25-chocottone",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "comparar",
+   "titulo": "Chocottone:\nR$ 4,90 de\ndiferença.",
+   "sub": "Mesma caixa de 400 g,\n**três mercados.**",
+   "cta": "Compare no app",
+   "etiquetas": [
+    {
+     "foto": "2026-12-22-39f417ec.jpg",
+     "foco": "50% 100%",
+     "mercado": "Campeiro Matriz",
+     "preco": "R$ 24,99",
+     "nota": "22/12"
+    },
+    {
+     "foto": "2026-12-16-fb7bb40a.jpg",
+     "foco": "50% 50%",
+     "mercado": "Mix Mateus",
+     "preco": "R$ 26,99",
+     "nota": "16/12",
+     "y": 40
+    }
+   ],
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Chocottone Bauducco 400 g",
+    "mercados": [
+     {
+      "nome": "Campeiro Matriz",
+      "nota": "22/12",
+      "preco": "R$ 24,99"
+     },
+     {
+      "nome": "Mix Mateus",
+      "nota": "16/12",
+      "preco": "R$ 26,99"
+     },
+     {
+      "nome": "Primavera II",
+      "nota": "20/12",
+      "preco": "R$ 29,89"
+     }
+    ]
+   },
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 16, 20 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "No Mix, ficou\n**no meio:**\nR$ 26,99.",
+   "sub": "Chocottone gotas 400 g, etiqueta de 16/12.",
+   "cartoes": [
+    {
+     "foto": "2026-12-16-fb7bb40a.jpg",
+     "foco": "35% 62%",
+     "rotulo": "Mix Mateus · 400 g",
+     "preco": "R$ 26,99",
+     "nota": "16/12"
+    },
+    {
+     "foto": "2026-12-22-39f417ec.jpg",
+     "foco": "50% 100%",
+     "rotulo": "Campeiro Matriz · 400 g",
+     "preco": "R$ 24,99",
+     "nota": "22/12"
+    }
+   ],
+   "fonte": "Etiqueta do Mix promocional; pode ter acabado. Preços da comunidade em 16 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Paçoquita 450 g:\n**R$ 3,30**\nde diferença.",
+   "sub": "Mesmo Chocottone, mercados diferentes.",
+   "cartoes": [
+    {
+     "foto": "2026-12-16-3d2ec65a.jpg",
+     "foco": "50% 72%",
+     "rotulo": "Mix Mateus · 450 g",
+     "preco": "R$ 35,99",
+     "nota": "16/12"
+    },
+    {
+     "foto": "2026-12-20-da624f8b.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Primavera II · 450 g",
+     "preco": "R$ 39,29",
+     "nota": "20/12"
+    }
+   ],
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 16 e 20/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Natal passou?\n**Confere antes**\n**de comprar.**",
+   "sub": "Preço de panetone muda rápido.",
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Chocottone Paçoquita 450 g",
+    "mercados": [
+     {
+      "nome": "Mix Mateus",
+      "nota": "16/12",
+      "preco": "R$ 35,99"
+     },
+     {
+      "nome": "Primavera II",
+      "nota": "20/12",
+      "preco": "R$ 39,29"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-22-39f417ec.jpg",
+     "foco": "50% 100%",
+     "rotulo": "Chocottone 400 g · Campeiro",
+     "preco": "R$ 24,99",
+     "nota": "22/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 16, 20 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Feliz Natal,\nAltamira!",
+   "sub": "Manda pra quem ainda vai comprar o panetone.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

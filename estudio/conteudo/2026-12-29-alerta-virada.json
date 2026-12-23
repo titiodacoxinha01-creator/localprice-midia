@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-29-alerta-virada",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "alerta",
+   "titulo": "Preço novo?\n**O app avisa.**",
+   "sub": "Ponha na lista ou monitore o produto.",
+   "tela": {
+    "tipo": "alerta",
+    "alertas": [
+     {
+      "titulo": "Batata: preço novo",
+      "texto": "R$ 10,05/kg no Campeiro Matriz (22/12)",
+      "icone": "sino"
+     },
+     {
+      "titulo": "Abacaxi pérola: preço novo",
+      "texto": "R$ 7,99 a unidade no Campeiro Matriz (22/12)",
+      "icone": "sino"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-22-3bf5e581.jpg",
+     "foco": "30% 60%",
+     "rotulo": "Batata · Campeiro Matriz",
+     "preco": "R$ 10,05/kg",
+     "nota": "22/12"
+    },
+    {
+     "foto": "2026-12-22-b4b008c7.jpg",
+     "foco": "50% 62%",
+     "rotulo": "Abacaxi pérola · Campeiro",
+     "preco": "R$ 7,99",
+     "nota": "22/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Batata da\nmaionese:\n**R$ 0,94 no quilo.**",
+   "sub": "Batata lavada, preço por quilo.",
+   "cartoes": [
+    {
+     "foto": "2026-12-22-3bf5e581.jpg",
+     "foco": "30% 60%",
+     "rotulo": "Campeiro Matriz · 22/12",
+     "preco": "R$ 10,05/kg",
+     "nota": "batata"
+    },
+    {
+     "foto": "2026-12-21-295067a1.jpg",
+     "foco": "50% 35%",
+     "rotulo": "Mix Mateus · 21/12",
+     "preco": "R$ 10,99/kg",
+     "nota": "batatinha lavada"
+    }
+   ],
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 21 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Fruta pra\nmesa da virada.",
+   "sub": "Abacaxi por unidade, melão por quilo.",
+   "cartoes": [
+    {
+     "foto": "2026-12-22-b4b008c7.jpg",
+     "foco": "50% 62%",
+     "rotulo": "Abacaxi pérola · Campeiro",
+     "preco": "R$ 7,99",
+     "nota": "unidade, 22/12"
+    },
+    {
+     "foto": "2026-12-21-011c6aa2.jpg",
+     "foco": "50% 40%",
+     "rotulo": "Melão amarelo · Mix",
+     "preco": "R$ 9,99/kg",
+     "nota": "21/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 21 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Tapioca pro\ncafé do dia 1º:\n**R$ 11,69 o quilo.**",
+   "sub": "Campeiro Matriz, etiqueta de 22/12.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Virada",
+    "itens": [
+     {
+      "nome": "Batata (kg)",
+      "nota": "R$ 10,05 · Campeiro Matriz · 22/12"
+     },
+     {
+      "nome": "Abacaxi pérola (un)",
+      "nota": "R$ 7,99 · Campeiro Matriz · 22/12"
+     },
+     {
+      "nome": "Melão amarelo (kg)",
+      "nota": "R$ 9,99 · Mix Mateus · 21/12"
+     },
+     {
+      "nome": "Tapioca molhada (kg)",
+      "nota": "R$ 11,69 · Campeiro Matriz · 22/12"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-22-e96b197f.jpg",
+     "foco": "50% 45%",
+     "rotulo": "Tapioca molhada · Campeiro",
+     "preco": "R$ 11,69/kg",
+     "nota": "22/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 21 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Boas festas,\nAltamira!",
+   "sub": "Comenta o que não falta na sua virada.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

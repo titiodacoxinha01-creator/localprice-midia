@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-29-short-batata-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "cartaz"
+ },
+ "cartaz": {
+  "selo": "Batata, preço por quilo",
+  "titulo": "Maionese da virada:\n**R$ 0,94 no quilo**",
+  "itens": [
+   {
+    "foto": "2026-12-22-3bf5e581.jpg",
+    "foco": "30% 60%",
+    "rotulo": "Campeiro Matriz",
+    "preco": "R$ 10,05/kg",
+    "nota": "22/12"
+   },
+   {
+    "foto": "2026-12-21-295067a1.jpg",
+    "foco": "50% 35%",
+    "rotulo": "Mix Mateus",
+    "preco": "R$ 10,99/kg",
+    "nota": "21/12"
+   }
+  ],
+  "nota": "Preços da comunidade; podem variar.",
+  "cta": "O app avisa"
+ },
+ "hud": {
+  "titulo": "Preço novo? O app avisa",
+  "sub": "Batata a R$ 10,05/kg no Campeiro Matriz.",
+  "icones": [
+   [
+    "sino",
+    "Alerta de preço"
+   ],
+   [
+    "pino",
+    "Campeiro e Mix"
+   ],
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Datas diferentes. Preços da comunidade em 21 e 22/12/2026; podem variar.",
+ "cenario": "hortifruti",
+ "cenario_inicio": 0
+}

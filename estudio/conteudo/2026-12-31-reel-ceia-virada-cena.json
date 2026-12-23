@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-31-reel-ceia-virada-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "celular"
+ },
+ "celular": {
+  "tela": {
+   "tipo": "itens",
+   "lista": "Ceia da virada",
+   "itens": [
+    {
+     "nome": "Pernil suíno Aurora c/ osso",
+     "nota": "R$ 20,89/kg · Mix · 21/12"
+    },
+    {
+     "nome": "Peru Seara congelado",
+     "nota": "R$ 25,98/kg · Mix · 21/12"
+    },
+    {
+     "nome": "Presunto suíno Seara fatiado",
+     "nota": "R$ 31,90/kg · Mix · 21/12"
+    }
+   ]
+  }
+ },
+ "hud": {
+  "titulo": "Ceia da virada: o quilo de cada um",
+  "sub": "Pernil R$ 20,89, peru R$ 25,98 no Mix.",
+  "icones": [
+   [
+    "lista",
+    "Lista no app"
+   ],
+   [
+    "pino",
+    "Mix Mateus"
+   ],
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Preço por quilo. Preços da comunidade em 21/12/2026; podem variar.",
+ "foco_desfoque": [
+  [
+   0,
+   0.15
+  ],
+  [
+   3,
+   0.55
+  ],
+  [
+   10,
+   0.7
+  ],
+  [
+   14,
+   0.3
+  ]
+ ],
+ "cenario": "frios-laticinios",
+ "cenario_inicio": 0
+}

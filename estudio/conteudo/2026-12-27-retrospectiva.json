@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-27-retrospectiva",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "cartoes",
+   "titulo": "2026 no mercado:\n**o que subiu,**\n**o que baixou.**",
+   "sub": "Mesmo produto, mesmo mercado.",
+   "cartoes": [
+    {
+     "foto": "2026-12-21-1edf5243.jpg",
+     "foco": "50% 72%",
+     "seta": "baixo",
+     "rotulo": "Azeite Andorinha 500 ml · Mix",
+     "preco": "R$ 29,59",
+     "nota": "21/12; era R$ 40,45 em 09/05"
+    },
+    {
+     "foto": "2026-12-21-bd267d4c.jpg",
+     "foco": "50% 30%",
+     "rotulo": "Nescau 350 g · Mix",
+     "preco": "R$ 11,59",
+     "nota": "21/12; era R$ 9,99 em 09/05"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade no Mix Mateus em 09/05 e 21/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Azeite Andorinha:\n**R$ 10,86 a menos.**",
+   "sub": "Extra virgem 500 ml, no Mix Mateus.",
+   "cartoes": [
+    {
+     "foto": "2026-05-09-64d86e7c.jpg",
+     "foco": "50% 85%",
+     "rotulo": "Mix Mateus · 09/05",
+     "preco": "R$ 40,45",
+     "nota": "antes (varejo)"
+    },
+    {
+     "foto": "2026-12-21-1edf5243.jpg",
+     "foco": "50% 72%",
+     "seta": "baixo",
+     "rotulo": "Mix Mateus · 21/12",
+     "preco": "R$ 29,59",
+     "nota": "agora"
+    }
+   ],
+   "fonte": "Etiqueta de 21/12 é de campanha de Natal; pode mudar. Preços da comunidade em 09/05 e 21/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Nescau 350 g:\n**R$ 1,60 a mais.**",
+   "sub": "Mesmo com placa de oferta em dezembro.",
+   "cartoes": [
+    {
+     "foto": "2026-05-09-c9969567.jpg",
+     "foco": "50% 85%",
+     "rotulo": "Mix Mateus · 09/05",
+     "preco": "R$ 9,99",
+     "nota": "antes"
+    },
+    {
+     "foto": "2026-12-21-bd267d4c.jpg",
+     "foco": "50% 30%",
+     "rotulo": "Mix Mateus · 21/12",
+     "preco": "R$ 11,59",
+     "nota": "agora"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 09/05 e 21/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Feijão caupi:\n**R$ 1,70 a mais**\nno pacote.",
+   "sub": "Tio Beto 1 kg, no Nossa Horta.",
+   "cartoes": [
+    {
+     "foto": "2026-09-08-7cdf83fe.jpg",
+     "foco": "50% 88%",
+     "rotulo": "Nossa Horta · 08/09",
+     "preco": "R$ 6,29",
+     "nota": "antes"
+    },
+    {
+     "foto": "2026-11-21-5f736ff9.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Nossa Horta · 21/11",
+     "preco": "R$ 7,99",
+     "nota": "agora"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 08/09 e 21/11/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Preço muda.\n**Etiqueta com**\n**data não mente.**",
+   "sub": "No app, cada preço tem foto e dia.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Preços de 2026",
+    "itens": [
+     {
+      "nome": "Azeite Andorinha 500 ml",
+      "nota": "R$ 29,59 · era R$ 40,45 · Mix"
+     },
+     {
+      "nome": "Nescau 350 g",
+      "nota": "R$ 11,59 · era R$ 9,99 · Mix"
+     },
+     {
+      "nome": "Feijão caupi Tio Beto 1 kg",
+      "nota": "R$ 7,99 · era R$ 6,29 · Nossa Horta"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-11-21-5f736ff9.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Feijão caupi · Nossa Horta",
+     "preco": "R$ 7,99",
+     "nota": "21/11"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade de 09/05 a 21/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Que 2027 venha\nmais barato!",
+   "sub": "Salva pra conferir na próxima compra.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

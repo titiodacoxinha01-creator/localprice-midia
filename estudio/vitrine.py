@@ -94,7 +94,7 @@ def tela(t, img):
                  f'<span class="btn">{ico("mais", 15, "#fff", 2.8)} Item</span></div>{its}')
     elif tipo == "alerta":
         ns = "".join(
-            f'<div class="ncard"><div class="nic">{ico("baixo", 18, VD, 2.8)}</div><div class="lt"><b>{md(a["titulo"])}</b>'
+            f'<div class="ncard"><div class="nic">{ico(a.get("icone", "baixo"), 18, VD, 2.8)}</div><div class="lt"><b>{md(a["titulo"])}</b>'
             f'<span>{md(a.get("texto", ""))}</span></div></div>' for a in t["alertas"])
         corpo = (f'<div class="tt"><div><h4>Notificações</h4><p>Alertas de preço</p></div></div>{ns}')
     else:

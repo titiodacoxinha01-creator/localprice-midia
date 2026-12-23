@@ -1,0 +1,69 @@
+{
+ "id": "2026-12-25-short-chocottone-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "celular"
+ },
+ "celular": {
+  "tela": {
+   "tipo": "comparar",
+   "produto": "Chocottone Bauducco 400 g",
+   "mercados": [
+    {
+     "nome": "Campeiro Matriz",
+     "nota": "22/12",
+     "preco": "R$ 24,99"
+    },
+    {
+     "nome": "Mix Mateus",
+     "nota": "16/12",
+     "preco": "R$ 26,99"
+    },
+    {
+     "nome": "Primavera II",
+     "nota": "20/12",
+     "preco": "R$ 29,89"
+    }
+   ]
+  }
+ },
+ "hud": {
+  "titulo": "Chocottone: R$ 4,90 de diferença",
+  "sub": "Mesma caixa de 400 g em três mercados.",
+  "icones": [
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ],
+   [
+    "pino",
+    "3 mercados"
+   ],
+   [
+    "check",
+    "Mesmo produto"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Datas diferentes. Preços da comunidade em 16, 20 e 22/12/2026; podem variar.",
+ "foco_desfoque": [
+  [
+   0,
+   0.15
+  ],
+  [
+   3,
+   0.55
+  ],
+  [
+   10,
+   0.7
+  ],
+  [
+   14,
+   0.3
+  ]
+ ],
+ "cenario": "padaria",
+ "cenario_inicio": 0
+}

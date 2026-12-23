@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-27-short-retrospectiva-cena",
+ "dur": 14,
+ "objeto": {
+  "tipo": "cartaz"
+ },
+ "cartaz": {
+  "selo": "Azeite Andorinha 500 ml · Mix",
+  "titulo": "Baixou\n**R$ 10,86**",
+  "itens": [
+   {
+    "foto": "2026-12-21-1edf5243.jpg",
+    "foco": "50% 72%",
+    "rotulo": "Agora · 21/12",
+    "preco": "R$ 29,59",
+    "nota": "Mix Mateus"
+   },
+   {
+    "foto": "2026-05-09-64d86e7c.jpg",
+    "foco": "50% 85%",
+    "rotulo": "Antes · 09/05",
+    "preco": "R$ 40,45",
+    "nota": "Mix Mateus"
+   }
+  ],
+  "nota": "Preços da comunidade; podem variar.",
+  "cta": "Veja no app"
+ },
+ "hud": {
+  "titulo": "2026: o que subiu e o que baixou",
+  "sub": "Azeite caiu R$ 10,86. Nescau subiu R$ 1,60.",
+  "icones": [
+   [
+    "camera",
+    "Fotos das etiquetas"
+   ],
+   [
+    "pino",
+    "Mix Mateus"
+   ],
+   [
+    "check",
+    "Mesmo produto"
+   ]
+  ]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 09/05 e 21/12/2026; podem variar.",
+ "cenario": "mercearia",
+ "cenario_inicio": 0
+}
