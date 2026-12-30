@@ -1,0 +1,118 @@
+{
+ "id": "2027-01-05-confirma-preco",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "selos",
+   "titulo": "Viu o preço?\n**Confirma pro vizinho.**",
+   "sub": "No mercado: mais baixo, certo ou mais alto.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Preços pra conferir",
+    "itens": [
+     {
+      "nome": "Alho picado Lopez 1 kg",
+      "nota": "R$ 40,69 · Campeiro · 22/12"
+     },
+     {
+      "nome": "Club Social 144 g",
+      "nota": "R$ 4,99 · Mix · 21/12"
+     },
+     {
+      "nome": "Tomate (kg)",
+      "nota": "R$ 18,99 · Mix · 21/12"
+     },
+     {
+      "nome": "Água Acquario c/ 12",
+      "nota": "R$ 13,08 · Campeiro · 18/12"
+     }
+    ]
+   },
+   "selos": [
+    {
+     "texto": "Preço\ncerto",
+     "icone": "check"
+    },
+    {
+     "texto": "Mudou?\nInforma",
+     "icone": "sino"
+    }
+   ],
+   "cartoes": [
+    {
+     "foto": "2026-12-22-d665daca.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Alho picado · Campeiro",
+     "preco": "R$ 40,69",
+     "nota": "1 kg · 22/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 18, 21 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Esses preços\nesperam uma\n**conferida.**",
+   "sub": "Fotos de vizinhos, em dezembro.",
+   "cartoes": [
+    {
+     "foto": "2026-12-22-d665daca.jpg",
+     "foco": "50% 80%",
+     "rotulo": "Campeiro Matriz · 22/12",
+     "preco": "R$ 40,69",
+     "nota": "alho picado sem sal Lopez 1 kg"
+    },
+    {
+     "foto": "2026-12-21-7f2f260d.jpg",
+     "foco": "50% 72%",
+     "rotulo": "Mix Mateus · 21/12",
+     "preco": "R$ 4,99",
+     "nota": "Club Social original 144 g"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 21 e 22/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Vale de quem\nestá **perto**\n**do mercado.**",
+   "sub": "O app confere a distância antes do voto.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Como conferir",
+    "itens": [
+     {
+      "nome": "Abra o preço no Feed",
+      "nota": "foto da etiqueta e data"
+     },
+     {
+      "nome": "Esteja no mercado",
+      "nota": "o app confere a distância"
+     },
+     {
+      "nome": "Toque na sua resposta",
+      "nota": "mais baixo, certo ou mais alto"
+     },
+     {
+      "nome": "Achou diferente?",
+      "nota": "informe o preço que viu"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "fotos-app/recortes/2026-12-18-f47ef4af-placa.jpg",
+     "foco": "50% 50%",
+     "rotulo": "Água Acquario c/ 12 · Campeiro",
+     "preco": "R$ 13,08",
+     "nota": "R$ 1,09 a garrafa · 18/12"
+    }
+   ],
+   "fonte": "Preço informado pela comunidade em 18/12/2026; pode variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Um toque ajuda\no bairro inteiro.",
+   "sub": "Manda pra quem faz as compras aí em casa.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

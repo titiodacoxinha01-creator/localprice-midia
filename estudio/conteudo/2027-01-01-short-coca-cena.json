@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-short-coca-cena",
+ "dur": 14,
+ "objeto": {"tipo": "celular"},
+ "celular": {
+  "tela": {
+   "tipo": "itens",
+   "lista": "Coca-Cola 350 ml",
+   "itens": [
+    {"nome": "Caixa c/ 12 · Campeiro", "nota": "R$ 47,88 = R$ 3,99 a lata · 18/12"},
+    {"nome": "Lata avulsa · Campeiro", "nota": "R$ 3,99 · 22/10"},
+    {"nome": "Lata avulsa · Mix", "nota": "R$ 3,89 · 17/09"}
+   ]
+  }
+ },
+ "hud": {
+  "titulo": "Caixa de 12 sai mais barato?",
+  "sub": "No Campeiro, R$ 3,99 a lata nas duas.",
+  "icones": [["carrinho", "Caixa ou lata"], ["pino", "Campeiro e Mix"], ["camera", "Fotos das etiquetas"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Datas diferentes. Preços da comunidade em 17/09, 22/10 e 18/12/2026; podem variar.",
+ "foco_desfoque": [[0, 0.15], [3, 0.55], [10, 0.7], [14, 0.3]],
+ "cenario": "mercearia",
+ "cenario_inicio": 0
+}

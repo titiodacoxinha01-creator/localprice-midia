@@ -1,0 +1,126 @@
+{
+ "id": "2027-01-03-tomate-subiu",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "lista",
+   "titulo": "O tomate subiu\ne **não voltou.**",
+   "sub": "R$ 8,99 o quilo em setembro; R$ 18,99 em dezembro.",
+   "fundo": "2026-11-21-1381516b.jpg",
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Tomate (kg)",
+    "mercados": [
+     {
+      "nome": "Mix Mateus",
+      "nota": "21/12",
+      "preco": "R$ 18,99"
+     },
+     {
+      "nome": "Nossa Horta",
+      "nota": "21/11",
+      "preco": "R$ 21,99"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-09-08-d18e8dd9.jpg",
+     "foco": "40% 45%",
+     "rotulo": "Nossa Horta · 08/09",
+     "preco": "R$ 8,99/kg"
+    },
+    {
+     "foto": "2026-12-21-e035469c.jpg",
+     "foco": "50% 40%",
+     "rotulo": "Mix · quilo · 21/12",
+     "preco": "R$ 18,99"
+    }
+   ],
+   "fonte": "Datas e mercados diferentes. Preços informados pela comunidade em 08/09, 21/11 e 21/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "No Nossa Horta,\no quilo\n**mais que dobrou.**",
+   "sub": "Mesmo mercado, dois meses e meio depois.",
+   "cartoes": [
+    {
+     "foto": "2026-09-08-d18e8dd9.jpg",
+     "foco": "40% 45%",
+     "rotulo": "Nossa Horta · 08/09",
+     "preco": "R$ 8,99/kg",
+     "nota": "tomate"
+    },
+    {
+     "foto": "2026-11-21-1381516b.jpg",
+     "foco": "50% 70%",
+     "rotulo": "Nossa Horta · 21/11",
+     "preco": "R$ 21,99/kg",
+     "nota": "tomate"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 08/09 e 21/11/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "Em dezembro,\no Mix marcou\n**R$ 18,99.**",
+   "sub": "Outro mercado: o dobro de setembro.",
+   "cartoes": [
+    {
+     "foto": "2026-12-21-e035469c.jpg",
+     "foco": "50% 40%",
+     "rotulo": "Mix Mateus · 21/12",
+     "preco": "R$ 18,99/kg",
+     "nota": "tomate longa vida"
+    },
+    {
+     "foto": "2026-11-21-1381516b.jpg",
+     "foco": "50% 70%",
+     "rotulo": "Nossa Horta · 21/11",
+     "preco": "R$ 21,99/kg",
+     "nota": "tomate"
+    }
+   ],
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 21/11 e 21/12/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Achou mais\nbarato?\n**Registra no app.**",
+   "sub": "Uma foto da etiqueta ajuda o bairro todo.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Tomate (kg)",
+    "itens": [
+     {
+      "nome": "Nossa Horta · 08/09",
+      "nota": "R$ 8,99"
+     },
+     {
+      "nome": "Nossa Horta · 21/11",
+      "nota": "R$ 21,99"
+     },
+     {
+      "nome": "Mix Mateus · 21/12",
+      "nota": "R$ 18,99"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "2026-12-21-e035469c.jpg",
+     "foco": "50% 40%",
+     "rotulo": "Tomate longa vida · Mix",
+     "preco": "R$ 18,99/kg",
+     "nota": "21/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 08/09, 21/11 e 21/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quanto tá o\ntomate aí?",
+   "sub": "Comenta o preço e o mercado do seu bairro.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

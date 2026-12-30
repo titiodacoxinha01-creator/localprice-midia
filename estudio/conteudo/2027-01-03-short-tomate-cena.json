@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-03-short-tomate-cena",
+ "dur": 14,
+ "objeto": {"tipo": "cartaz"},
+ "cartaz": {
+  "selo": "Tomate, preço por quilo",
+  "titulo": "Era R$ 8,99 em set.\n**Em dez.: R$ 18,99**",
+  "itens": [
+   {"foto": "2026-12-21-e035469c.jpg", "foco": "50% 40%", "rotulo": "Mix Mateus", "preco": "R$ 18,99/kg", "nota": "21/12"},
+   {"foto": "2026-11-21-1381516b.jpg", "foco": "50% 70%", "rotulo": "Nossa Horta", "preco": "R$ 21,99/kg", "nota": "21/11"}
+  ],
+  "nota": "Preços da comunidade; podem variar.",
+  "cta": "Compare no app"
+ },
+ "hud": {
+  "titulo": "O tomate subiu e não voltou",
+  "sub": "R$ 8,99/kg no Nossa Horta em 08/09.",
+  "icones": [["pino", "Mix e Nossa Horta"], ["relogio", "Set. a dez."], ["camera", "Fotos das etiquetas"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Datas e mercados diferentes. Preços da comunidade em 08/09, 21/11 e 21/12/2026; podem variar.",
+ "cenario": "hortifruti",
+ "cenario_inicio": 0
+}

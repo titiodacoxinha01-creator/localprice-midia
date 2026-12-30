@@ -1,0 +1,135 @@
+{
+ "id": "2027-01-01-coca-caixa",
+ "estilo": "vitrine",
+ "paginas": [
+  {
+   "tipo": "comparar",
+   "titulo": "Caixa com 12\nsai mais barato?\n**Nem sempre.**",
+   "sub": "No Campeiro, R$ 3,99 a lata nas duas.",
+   "cta": "Faz a conta no app",
+   "etiquetas": [
+    {
+     "foto": "2026-12-18-e4293597.jpg",
+     "foco": "50% 88%",
+     "mercado": "Campeiro · caixa c/ 12",
+     "preco": "R$ 47,88",
+     "nota": "R$ 3,99 a lata · 18/12",
+     "y": 40
+    },
+    {
+     "foto": "2026-10-22-77f08044.jpg",
+     "foco": "50% 62%",
+     "mercado": "Campeiro · lata avulsa",
+     "preco": "R$ 3,99",
+     "nota": "22/10",
+     "y": 40
+    }
+   ],
+   "tela": {
+    "tipo": "comparar",
+    "produto": "Coca-Cola lata 350 ml",
+    "mercados": [
+     {
+      "nome": "Mix Mateus",
+      "nota": "17/09",
+      "preco": "R$ 3,89"
+     },
+     {
+      "nome": "Campeiro Matriz",
+      "nota": "22/10",
+      "preco": "R$ 3,99"
+     },
+     {
+      "nome": "Primavera II",
+      "nota": "02/10",
+      "preco": "R$ 4,49"
+     }
+    ]
+   },
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 17/09, 02/10, 22/10 e 18/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "A conta da caixa:\n**R$ 47,88 ÷ 12**\n**= R$ 3,99.**",
+   "sub": "O mesmo preço da lata avulsa no Campeiro.",
+   "cartoes": [
+    {
+     "foto": "2026-12-18-e4293597.jpg",
+     "foco": "50% 70%",
+     "rotulo": "Campeiro · 18/12",
+     "preco": "R$ 47,88",
+     "nota": "caixa com 12 latas"
+    },
+    {
+     "foto": "2026-10-22-77f08044.jpg",
+     "foco": "50% 55%",
+     "rotulo": "Campeiro · 22/10",
+     "preco": "R$ 3,99",
+     "nota": "lata avulsa"
+    }
+   ],
+   "fonte": "Datas diferentes. Preços informados pela comunidade em 22/10 e 18/12/2026; podem variar."
+  },
+  {
+   "tipo": "cartoes",
+   "titulo": "No Mix, a caixa\ntambém não\n**baixa a lata.**",
+   "sub": "Etiqueta de 17/09: caixa com 12 a R$ 46,68.",
+   "cartoes": [
+    {
+     "foto": "2026-09-17-777c03c8.jpg",
+     "foco": "50% 75%",
+     "rotulo": "Mix Mateus · 17/09",
+     "preco": "R$ 3,89",
+     "nota": "lata; caixa c/ 12 = R$ 3,89 cada"
+    },
+    {
+     "foto": "2026-10-02-8c57a75c.jpg",
+     "foco": "50% 70%",
+     "rotulo": "Primavera II · 02/10",
+     "preco": "R$ 4,49",
+     "nota": "lata avulsa"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 17/09 e 02/10/2026; podem variar."
+  },
+  {
+   "tipo": "verde",
+   "titulo": "Na água, o\ncartaz já fez\n**a conta: R$ 1,09.**",
+   "sub": "Acquario 500 ml, fardo com 12, Campeiro, 18/12.",
+   "tela": {
+    "tipo": "itens",
+    "lista": "Bebidas do dia 1º",
+    "itens": [
+     {
+      "nome": "Coca-Cola lata 350 ml",
+      "nota": "R$ 3,89 · Mix · 17/09"
+     },
+     {
+      "nome": "Coca-Cola caixa c/ 12",
+      "nota": "R$ 47,88 · Campeiro · 18/12"
+     },
+     {
+      "nome": "Água Acquario 500 ml c/ 12",
+      "nota": "R$ 13,08 · Campeiro · 18/12"
+     }
+    ]
+   },
+   "cartoes": [
+    {
+     "foto": "fotos-app/recortes/2026-12-18-f47ef4af-placa.jpg",
+     "foco": "50% 50%",
+     "rotulo": "Água Acquario c/ 12 · Campeiro",
+     "preco": "R$ 13,08",
+     "nota": "R$ 1,09 a garrafa · 18/12"
+    }
+   ],
+   "fonte": "Preços informados pela comunidade em 17/09 e 18/12/2026; podem variar."
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Pacote grande\nnem sempre\né economia.",
+   "sub": "Divide pelo número de unidades antes de levar.",
+   "cta": "localprice.com.br"
+  }
+ ]
+}

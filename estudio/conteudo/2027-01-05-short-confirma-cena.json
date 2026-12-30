@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-05-short-confirma-cena",
+ "dur": 14,
+ "objeto": {"tipo": "celular"},
+ "celular": {
+  "tela": {
+   "tipo": "itens",
+   "lista": "Preços pra conferir",
+   "itens": [
+    {"nome": "Club Social 144 g", "nota": "R$ 4,99 · Mix · 21/12"},
+    {"nome": "Alho picado Lopez 1 kg", "nota": "R$ 40,69 · Campeiro · 22/12"},
+    {"nome": "Água Acquario c/ 12", "nota": "R$ 13,08 · Campeiro · 18/12"}
+   ]
+  }
+ },
+ "hud": {
+  "titulo": "Viu o preço? Confirma pro vizinho",
+  "sub": "Mais baixo, certo ou mais alto: um toque.",
+  "icones": [["check", "Preço certo"], ["pino", "Perto do mercado"], ["camera", "Fotos das etiquetas"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Preços da comunidade em 18, 21 e 22/12/2026; podem variar.",
+ "foco_desfoque": [[0, 0.15], [3, 0.55], [10, 0.7], [14, 0.3]],
+ "cenario": "padaria",
+ "cenario_inicio": 0
+}

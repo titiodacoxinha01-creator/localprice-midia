@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-07-reel-agua-sanitaria-cena",
+ "dur": 14,
+ "objeto": {"tipo": "cartaz"},
+ "cartaz": {
+  "selo": "Água sanitária, preço por litro",
+  "titulo": "Garrafa de 2 litros:\n**R$ 2,58 o litro**",
+  "itens": [
+   {"foto": "2026-09-17-0791a479.jpg", "foco": "50% 70%", "rotulo": "Clorito 2 L · Mix", "preco": "R$ 5,15", "nota": "R$ 2,58/L · 17/09"},
+   {"foto": "2026-09-11-8e0b4d93.jpg", "foco": "50% 60%", "rotulo": "Clorada 1 L · Campeiro", "preco": "R$ 2,79", "nota": "R$ 2,79/L · 11/09"}
+  ],
+  "nota": "Marcas diferentes. Preços da comunidade; podem variar.",
+  "cta": "Compare no app"
+ },
+ "hud": {
+  "titulo": "Água sanitária: olha o litro",
+  "sub": "Clorito 2 L e Clorada 1 L, marcas diferentes.",
+  "icones": [["carrinho", "Preço por litro"], ["pino", "Mix e Campeiro"], ["camera", "Fotos das etiquetas"]]
+ },
+ "aviso": "Ambiente criado com IA; preços reais. Marcas e datas diferentes. Preços da comunidade em 11 e 17/09/2026; podem variar.",
+ "cenario": "limpeza",
+ "cenario_inicio": 0
+}
